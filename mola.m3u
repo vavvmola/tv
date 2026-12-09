@@ -47,6 +47,8 @@ http://vavoo.net/live2/play3/2851539143.m3u8
 http://vavoo.net/live2/play3/3236362911.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Spor",BEIN SPORTS 2 (1)
 http://vavoo.net/live2/play3/3694662475.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Spor",BEIN SPORTS 2 (6)
+http://vavoo.net/live2/play3/1447241506.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Spor",BEIN SPORTS 2 (7)
 http://vavoo.net/live2/play3/2509466191.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Spor",BEIN SPORTS 3 (1)
@@ -159,6 +161,10 @@ http://vavoo.net/live2/play3/1204200801.m3u8
 http://vavoo.net/live2/play3/3814925371.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Spor",EXXEN TV SPOR 1 720P (1)
 http://vavoo.net/live2/play3/3333902867.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Spor",EXXEN TV SPOR 2 (1)
+http://vavoo.net/live2/play3/3377046146.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Spor",EXXEN TV SPOR 2 (1)
+http://vavoo.net/live2/play3/3673037054.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Spor",EXXEN TV SPOR 3 (1)
 http://vavoo.net/live2/play3/851841067.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Spor",EXXEN TV SPOR 4 (1)
@@ -345,6 +351,8 @@ http://vavoo.net/live2/play3/2046583925.m3u8
 http://vavoo.net/live2/play3/3746683810.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Spor",TIVIBU SPOR 2 (7)
 http://vavoo.net/live2/play3/478254799.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Spor",TIVIBU SPOR 2 (7)
+http://vavoo.net/live2/play3/4151534486.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Spor",TIVIBU SPOR 3 (6)
 http://vavoo.net/live2/play3/3794924050.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Spor",TIVIBU SPOR 3 (7)
@@ -377,6 +385,8 @@ http://vavoo.net/live2/play3/2794936913.m3u8
 http://vavoo.net/live2/play3/3146429334.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Spor",TJK TV (6)
 http://vavoo.net/live2/play3/3887658051.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Spor",TJK TV (7)
+http://vavoo.net/live2/play3/2322888064.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Spor",TRT SPOR (1)
 http://vavoo.net/live2/play3/2262969938.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Spor",TRT SPOR (1)
@@ -469,6 +479,8 @@ http://vavoo.net/live2/play3/3418237531.m3u8
 http://vavoo.net/live2/play3/275850888.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Ulusal",BRT 1 (1)
 http://vavoo.net/live2/play3/2667659514.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Ulusal",BRT 1 (6)
+http://vavoo.net/live2/play3/2793254316.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Ulusal",BRT 1 (7)
 http://vavoo.net/live2/play3/3640951918.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Ulusal",BRT 2 (1)
@@ -491,6 +503,8 @@ http://vavoo.net/live2/play3/1827094680.m3u8
 http://vavoo.net/live2/play3/3814521935.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Ulusal",EUROSTAR (6)
 http://vavoo.net/live2/play3/2147614081.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Ulusal",EXXEN TV (1)
+http://vavoo.net/live2/play3/194469526.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Ulusal",FOX (6)
 http://vavoo.net/live2/play3/145391758.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Ulusal",FOX (7)
@@ -705,8 +719,6 @@ http://vavoo.net/live2/play3/504009173.m3u8
 http://vavoo.net/live2/play3/3271096410.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Ulusal",TV 100 (6)
 http://vavoo.net/live2/play3/1685299472.m3u8
-#EXTINF:-1 tvg-id="" group-title="TR Ulusal",TV 100 (7)
-http://vavoo.net/live2/play3/163520723.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Ulusal",TV 4 (1)
 http://vavoo.net/live2/play3/357442962.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Ulusal",TV 4 (6)
@@ -779,6 +791,8 @@ http://vavoo.net/live2/play3/3041245607.m3u8
 http://vavoo.net/live2/play3/2617318386.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",BEIN MOVIES ACTION 2 (7)
 http://vavoo.net/live2/play3/650851542.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Film",BEIN MOVIES FAMILY (6)
+http://vavoo.net/live2/play3/2485199152.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",BEIN MOVIES FAMILY (7)
 http://vavoo.net/live2/play3/1322228068.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",BEIN MOVIES PREMIERE (6)
@@ -877,6 +891,8 @@ http://vavoo.net/live2/play3/771907853.m3u8
 http://vavoo.net/live2/play3/1772231645.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",CINEVERSE AKS YON 7 (1)
 http://vavoo.net/live2/play3/1422013037.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Film",CINEVERSE B L MKURGU 1 (1)
+http://vavoo.net/live2/play3/759608989.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",CINEVERSE B L MKURGU 2 (1)
 http://vavoo.net/live2/play3/1793510477.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",CINEVERSE B L MKURGU 3 (1)
@@ -887,6 +903,8 @@ http://vavoo.net/live2/play3/3852876269.m3u8
 http://vavoo.net/live2/play3/3636858973.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",CINEVERSE B L MKURGU 6 (1)
 http://vavoo.net/live2/play3/2674289293.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Film",CINEVERSE FANTASY 1 (1)
+http://vavoo.net/live2/play3/1215554455.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",CINEVERSE FANTASY 2 (1)
 http://vavoo.net/live2/play3/265525575.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",CINEVERSE FANTASY 3 (1)
@@ -963,6 +981,8 @@ http://vavoo.net/live2/play3/1383473435.m3u8
 http://vavoo.net/live2/play3/633768195.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",ENO VIZYON 11 (7)
 http://vavoo.net/live2/play3/1545196944.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Film",ENO VIZYON 12 (7)
+http://vavoo.net/live2/play3/465153856.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",ENO VIZYON 14 (7)
 http://vavoo.net/live2/play3/2499369696.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",ENO VIZYON 15 (7)
@@ -973,6 +993,8 @@ http://vavoo.net/live2/play3/251061611.m3u8
 http://vavoo.net/live2/play3/2176192715.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",ENO VIZYON 7 (7)
 http://vavoo.net/live2/play3/4218831787.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Film",ENO WESTERN (6)
+http://vavoo.net/live2/play3/1329952795.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",ENO WESTERN (7)
 http://vavoo.net/live2/play3/1134525301.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",FILMBOX AKSIYON (7)
@@ -1125,8 +1147,6 @@ http://vavoo.net/live2/play3/3972923359.m3u8
 http://vavoo.net/live2/play3/3433248093.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",REAL BOX ACTION (6)
 http://vavoo.net/live2/play3/2087444701.m3u8
-#EXTINF:-1 tvg-id="" group-title="TR Film",SALON 1 (6)
-http://vavoo.net/live2/play3/2666583536.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",SALON 1 (7)
 http://vavoo.net/live2/play3/2217333005.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",SALON 2 (6)
@@ -1165,8 +1185,6 @@ http://vavoo.net/live2/play3/3131911051.m3u8
 http://vavoo.net/live2/play3/3440711580.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",SINEMA AKSIYON 1 (7)
 http://vavoo.net/live2/play3/1293127897.m3u8
-#EXTINF:-1 tvg-id="" group-title="TR Film",SINEMA AKSIYON 2 (7)
-http://vavoo.net/live2/play3/179563017.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",SINEMA KOMED (1)
 http://vavoo.net/live2/play3/440774949.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",SINEMA KOMEDI (7)
@@ -1187,22 +1205,28 @@ http://vavoo.net/live2/play3/1897159473.m3u8
 http://vavoo.net/live2/play3/3971603427.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",SINEMA YERLI 1 (7)
 http://vavoo.net/live2/play3/2484805699.m3u8
-#EXTINF:-1 tvg-id="" group-title="TR Film",SINEMAX COMEDI (7)
-http://vavoo.net/live2/play3/846127862.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",SINEMAX DRAMA (7)
 http://vavoo.net/live2/play3/2789249461.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Film",SINEMAX FAMILY (7)
+http://vavoo.net/live2/play3/1469484475.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Film",SINEMAX TURK (7)
+http://vavoo.net/live2/play3/4201568953.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",SINEVIZYON 1 (7)
 http://vavoo.net/live2/play3/3562169936.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",SINEVIZYON 5 (7)
 http://vavoo.net/live2/play3/567459984.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",SINEVIZYON TURK 1 (7)
 http://vavoo.net/live2/play3/237327525.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Film",SINEVIZYON TURK 2 (7)
+http://vavoo.net/live2/play3/1233464949.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",SINEVIZYON TURK 5 (7)
 http://vavoo.net/live2/play3/4221956709.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",SINEVIZYON TURK 6 (7)
 http://vavoo.net/live2/play3/3154479285.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",SINEVIZYON TURK 7 (7)
 http://vavoo.net/live2/play3/2170921221.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Film",SINEVIZYON TURK 9 (7)
+http://vavoo.net/live2/play3/1045765988.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",SIVAS VIZYON 58 TV (1)
 http://vavoo.net/live2/play3/716793106.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",SMART BOX ACTION (6)
@@ -1211,22 +1235,24 @@ http://vavoo.net/live2/play3/3310537792.m3u8
 http://vavoo.net/live2/play3/3275326615.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",VIZYON 58 (6)
 http://vavoo.net/live2/play3/1264201556.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Film",VIZYON 58 (7)
+http://vavoo.net/live2/play3/1283602496.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Film",VIZYON 58 TV SIVAS (7)
+http://vavoo.net/live2/play3/2278118654.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",YESILCAM (6)
 http://vavoo.net/live2/play3/1584335383.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Film",YESILCAM 1 (7)
+http://vavoo.net/live2/play3/1952835738.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",YESILCAM 2 (7)
 http://vavoo.net/live2/play3/868586058.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Film",YESILCAM 3 (7)
 http://vavoo.net/live2/play3/245742586.m3u8
-#EXTINF:-1 tvg-id="" group-title="TR Film",⚜ ⚜ NETFLIX MOVIES ⚜ ⚜ (1)
-http://vavoo.net/live2/play3/3416743954.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Haber",24 (1)
 http://vavoo.net/live2/play3/536029186.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Haber",24 (1)
 http://vavoo.net/live2/play3/1998168122.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Haber",24 (7)
 http://vavoo.net/live2/play3/1702937932.m3u8
-#EXTINF:-1 tvg-id="" group-title="TR Haber",24 HABER (1)
-http://vavoo.net/live2/play3/3828793616.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Haber",24 TV (6)
 http://vavoo.net/live2/play3/3822901239.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Haber",A HABER (1)
@@ -1419,6 +1445,8 @@ http://vavoo.net/live2/play3/3562740054.m3u8
 http://vavoo.net/live2/play3/1718429323.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Haber",TGRT HABER (7)
 http://vavoo.net/live2/play3/1684631959.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Haber",TRABZON HABER 61 TV (1)
+http://vavoo.net/live2/play3/1840643644.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Haber",TRT HABER (1)
 http://vavoo.net/live2/play3/603651638.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Haber",TRT HABER (1)
@@ -1539,8 +1567,6 @@ http://vavoo.net/live2/play3/3293739828.m3u8
 http://vavoo.net/live2/play3/2084587437.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Yerel",AV TV (1)
 http://vavoo.net/live2/play3/154080342.m3u8
-#EXTINF:-1 tvg-id="" group-title="TR Yerel",BIR TV (6)
-http://vavoo.net/live2/play3/2540770089.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Yerel",CAN TV (1)
 http://vavoo.net/live2/play3/1822525741.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Yerel",CAN TV (6)
@@ -1603,6 +1629,8 @@ http://vavoo.net/live2/play3/2488859400.m3u8
 http://vavoo.net/live2/play3/666189323.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Yerel",KADIRGA (7)
 http://vavoo.net/live2/play3/2717283979.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Yerel",KADIRGA TV (6)
+http://vavoo.net/live2/play3/2093940826.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Yerel",KAHRAMANMARA AKSU TV (1)
 http://vavoo.net/live2/play3/1716018058.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Yerel",KANAL 12 (6)
@@ -1715,6 +1743,8 @@ http://vavoo.net/live2/play3/985769071.m3u8
 http://vavoo.net/live2/play3/2354543811.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Yerel",SUN TV (1)
 http://vavoo.net/live2/play3/3122863032.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Yerel",T.A.Y TV (1)
+http://vavoo.net/live2/play3/3633765645.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Yerel",TAY (7)
 http://vavoo.net/live2/play3/2927324913.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Yerel",TAY TV (6)
@@ -1767,8 +1797,6 @@ http://vavoo.net/live2/play3/4096569454.m3u8
 http://vavoo.net/live2/play3/2591986518.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Radyo",EFKAR FM CANLI RADYO (1)
 http://vavoo.net/live2/play3/2156922182.m3u8
-#EXTINF:-1 tvg-id="" group-title="TR Radyo",FMTV (1)
-http://vavoo.net/live2/play3/3681963823.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Radyo",KRAL FM (1)
 http://vavoo.net/live2/play3/3585033856.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Radyo",KRAL FM ARABESK (1)
@@ -1815,22 +1843,16 @@ http://vavoo.net/live2/play3/1871521087.m3u8
 http://vavoo.net/live2/play3/4003996810.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Müzik",FERDI TAYFUR (1)
 http://vavoo.net/live2/play3/2308263834.m3u8
-#EXTINF:-1 tvg-id="" group-title="TR Müzik",FM TV (1)
-http://vavoo.net/live2/play3/1285510370.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Müzik",FM TV (6)
 http://vavoo.net/live2/play3/4253863829.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Müzik",IBRAHIM ERKAL (1)
 http://vavoo.net/live2/play3/3035925554.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Müzik",IBRAHIM TATLISES (1)
 http://vavoo.net/live2/play3/2135559174.m3u8
-#EXTINF:-1 tvg-id="" group-title="TR Müzik",KRAL POP (7)
-http://vavoo.net/live2/play3/4169838993.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Müzik",KRAL POP (1)
+http://vavoo.net/live2/play3/4012432749.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Müzik",KRAL TV (1)
 http://vavoo.net/live2/play3/2879812830.m3u8
-#EXTINF:-1 tvg-id="" group-title="TR Müzik",KRAL TV (6)
-http://vavoo.net/live2/play3/1505032467.m3u8
-#EXTINF:-1 tvg-id="" group-title="TR Müzik",KRAL TV (7)
-http://vavoo.net/live2/play3/1131281902.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Müzik",MAHSUN KIRMIZIGUL (1)
 http://vavoo.net/live2/play3/2387238073.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Müzik",MTV LIVE (1)
@@ -1895,6 +1917,8 @@ http://vavoo.net/live2/play3/3918815882.m3u8
 http://vavoo.net/live2/play3/2451600415.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Müzik",SEZEN AKSU (1)
 http://vavoo.net/live2/play3/2562804524.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Müzik",SLOW KARADENIZ (1)
+http://vavoo.net/live2/play3/1388101311.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Müzik",T RK E POP (1)
 http://vavoo.net/live2/play3/2786853104.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Müzik",TARKAN (1)
@@ -2055,8 +2079,6 @@ http://vavoo.net/live2/play3/1788503935.m3u8
 http://vavoo.net/live2/play3/4204615990.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Çocuk",AKILLI TAVSAN MOMO (7)
 http://vavoo.net/live2/play3/4093001640.m3u8
-#EXTINF:-1 tvg-id="" group-title="TR Çocuk",AKLILI TV (7)
-http://vavoo.net/live2/play3/3737299250.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Çocuk",ANIMATION 1 (1)
 http://vavoo.net/live2/play3/727427437.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Çocuk",ANKARA T RKIYEM TV (1)
@@ -2081,8 +2103,6 @@ http://vavoo.net/live2/play3/11743931.m3u8
 http://vavoo.net/live2/play3/2943974208.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Çocuk",CAILLOU (6)
 http://vavoo.net/live2/play3/4136709820.m3u8
-#EXTINF:-1 tvg-id="" group-title="TR Çocuk",CAILLOU TV (7)
-http://vavoo.net/live2/play3/3626289230.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Çocuk",CARTOON NETWORK (1)
 http://vavoo.net/live2/play3/3278185898.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Çocuk",CARTOON NETWORK (1)
@@ -2129,8 +2149,6 @@ http://vavoo.net/live2/play3/3614565410.m3u8
 http://vavoo.net/live2/play3/3751527622.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Çocuk",ELIFIN DUSLERI (7)
 http://vavoo.net/live2/play3/2406323623.m3u8
-#EXTINF:-1 tvg-id="" group-title="TR Çocuk",ENGLISH CLUB TV (1)
-http://vavoo.net/live2/play3/925055356.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Çocuk",ENO ANIMASYON (6)
 http://vavoo.net/live2/play3/659694487.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Çocuk",KELOGLAN (7)
@@ -2343,6 +2361,8 @@ http://vavoo.net/live2/play3/2650916441.m3u8
 http://vavoo.net/live2/play3/4090316698.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Diğer",D Ğ N TV (GERMANY) (1)
 http://vavoo.net/live2/play3/2660902091.m3u8
+#EXTINF:-1 tvg-id="" group-title="TR Diğer",DIM TV (6)
+http://vavoo.net/live2/play3/1072972009.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Diğer",DOCUSCREEN (6)
 http://vavoo.net/live2/play3/21456218.m3u8
 #EXTINF:-1 tvg-id="" group-title="TR Diğer",DUCU BOX (1)
@@ -2372,6 +2392,8 @@ http://vavoo.net/live2/play3/4102427354.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",1.2.3 TV (7)
 http://vavoo.net/live2/play3/51258455.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",13TH STREET (1)
+http://vavoo.net/live2/play3/3854738303.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",13TH STREET (1)
 http://vavoo.net/live2/play3/1936179383.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",13TH STREET (1)
 http://vavoo.net/live2/play3/3693518666.m3u8
@@ -2393,8 +2415,10 @@ http://vavoo.net/live2/play3/3702637984.m3u8
 http://vavoo.net/live2/play3/1902600011.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",6EREN (1)
 http://vavoo.net/live2/play3/2746922057.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",A&E (1)
-http://vavoo.net/live2/play3/2938852936.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",[[[ TELEKOM SPORT ]]] (1)
+http://vavoo.net/live2/play3/21833873.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",ALEX BERLIN (6)
+http://vavoo.net/live2/play3/1783241050.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",ALLGAU (7)
 http://vavoo.net/live2/play3/2187027877.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",ALLGAU TV (6)
@@ -2409,6 +2433,10 @@ http://vavoo.net/live2/play3/1048451198.m3u8
 http://vavoo.net/live2/play3/3648815838.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",AMAZON PRIME SPORT [NUR LIVE STREAMING] (6)
 http://vavoo.net/live2/play3/3009416021.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",AMAZON PRIME VIDEO 1 (6)
+http://vavoo.net/live2/play3/3566533815.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",AMAZON PRIME VIDEO 2 (6)
+http://vavoo.net/live2/play3/2469693031.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",ANIMAL PLANET (1)
 http://vavoo.net/live2/play3/2440347370.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",ANIMAL PLANET (6)
@@ -2537,16 +2565,10 @@ http://vavoo.net/live2/play3/793765949.m3u8
 http://vavoo.net/live2/play3/1261340148.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT 15 (1)
 http://vavoo.net/live2/play3/1549111735.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT 2 (1)
-http://vavoo.net/live2/play3/3252696370.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT 2 HDR (1)
-http://vavoo.net/live2/play3/2417446332.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT 3 (1)
 http://vavoo.net/live2/play3/3600490865.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT 3 HDR (1)
 http://vavoo.net/live2/play3/1300337721.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT 4 (1)
-http://vavoo.net/live2/play3/3002748088.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT 4 HDR (1)
 http://vavoo.net/live2/play3/821203553.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT 5 (1)
@@ -2581,8 +2603,6 @@ http://vavoo.net/live2/play3/2413964286.m3u8
 http://vavoo.net/live2/play3/1128803168.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT DIRECT 18 (1)
 http://vavoo.net/live2/play3/2590521804.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT DIRECT 2 (1)
-http://vavoo.net/live2/play3/288538448.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT DIRECT 2 HDR (1)
 http://vavoo.net/live2/play3/4293452996.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT DIRECT 3 (1)
@@ -2593,10 +2613,10 @@ http://vavoo.net/live2/play3/578698561.m3u8
 http://vavoo.net/live2/play3/3613243095.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT DIRECT 4 HDR (1)
 http://vavoo.net/live2/play3/1594702617.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT DIRECT 5 (1)
-http://vavoo.net/live2/play3/469218889.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT DIRECT 6 (1)
 http://vavoo.net/live2/play3/2507714986.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT DIRECT 7 (1)
+http://vavoo.net/live2/play3/1506980148.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT DIRECT 8 (1)
 http://vavoo.net/live2/play3/2163385240.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUE SPORT DIRECT 9 (1)
@@ -2607,6 +2627,8 @@ http://vavoo.net/live2/play3/3609692090.m3u8
 http://vavoo.net/live2/play3/2551196858.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUETV ACTION (1)
 http://vavoo.net/live2/play3/3241315611.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",BLUETV ACTION 1 ʜᴅ (1)
+http://vavoo.net/live2/play3/3662014053.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUETV ACTION 2 ʜᴅ (1)
 http://vavoo.net/live2/play3/1135050852.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUETV ACTION 3 ʜᴅ (1)
@@ -2615,10 +2637,10 @@ http://vavoo.net/live2/play3/2183749540.m3u8
 http://vavoo.net/live2/play3/3384694759.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUETV BOLLYWOOD ʜᴅ (1)
 http://vavoo.net/live2/play3/1996843166.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",BLUETV DOKU ʜᴅ (1)
+http://vavoo.net/live2/play3/1314250328.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUETV DRAMA (1)
 http://vavoo.net/live2/play3/3938261779.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",BLUETV DRAMA ʜᴅ (1)
-http://vavoo.net/live2/play3/3248359584.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUETV FAMILIE (1)
 http://vavoo.net/live2/play3/517883717.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUETV FAMILIE 1 ʜᴅ (1)
@@ -2657,6 +2679,8 @@ http://vavoo.net/live2/play3/3550703884.m3u8
 http://vavoo.net/live2/play3/345631549.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUETV SCI-FI (1)
 http://vavoo.net/live2/play3/4009827610.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",BLUETV SCIENCE-FICTION ʜᴅ (1)
+http://vavoo.net/live2/play3/238647737.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUETV THRILLER (1)
 http://vavoo.net/live2/play3/1587625851.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BLUETV THRILLER ʜᴅ (1)
@@ -2667,8 +2691,6 @@ http://vavoo.net/live2/play3/3858606957.m3u8
 http://vavoo.net/live2/play3/248401354.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BOOMERANG (7)
 http://vavoo.net/live2/play3/1143040565.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",BOOMERANG (BACKUP 2) (1)
-http://vavoo.net/live2/play3/325322989.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BOOMERANG (BACKUP 3) (1)
 http://vavoo.net/live2/play3/3627604808.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",BOOMERANG (BACKUP) (1)
@@ -2713,42 +2735,30 @@ http://vavoo.net/live2/play3/2684116845.m3u8
 http://vavoo.net/live2/play3/736901547.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME ACTION (6)
 http://vavoo.net/live2/play3/1091580590.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME ANIMATION (6)
+http://vavoo.net/live2/play3/1232797460.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME CINEMA (6)
+http://vavoo.net/live2/play3/898111808.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME DC MOVIES (6)
 http://vavoo.net/live2/play3/1383025134.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FAMILIE (6)
 http://vavoo.net/live2/play3/4015760059.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FILMAX ACTION (6)
-http://vavoo.net/live2/play3/3936933132.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FILMAX ANIMATION (6)
-http://vavoo.net/live2/play3/1191389220.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FILMAX ARNOLD SCHWARZENEGGER (6)
+http://vavoo.net/live2/play3/25175066.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FILMAX BOLLYWOOD (6)
 http://vavoo.net/live2/play3/1326319080.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FILMAX BOLLYWOOD 2 (6)
 http://vavoo.net/live2/play3/844772564.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FILMAX DENZEL WASHINGTON (6)
-http://vavoo.net/live2/play3/2660224676.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FILMAX FAMILY (6)
-http://vavoo.net/live2/play3/287503823.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FILMAX HARRY POTTER (6)
 http://vavoo.net/live2/play3/91694108.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FILMAX HITS (6)
-http://vavoo.net/live2/play3/631726102.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FILMAX JASON STATHAM (6)
-http://vavoo.net/live2/play3/3403016754.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FILMAX JEAN CLAUDE VAN DAMME (6)
-http://vavoo.net/live2/play3/3537055457.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FILMAX LEONARDO DICAPRIO (6)
 http://vavoo.net/live2/play3/1039622497.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FILMAX SYLVESTER STALLONE (6)
 http://vavoo.net/live2/play3/2075303878.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FILMAX TOM CRUISE (6)
 http://vavoo.net/live2/play3/3302097478.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME FILMAX WILL SMITH (6)
-http://vavoo.net/live2/play3/3193816439.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME HORROR (6)
 http://vavoo.net/live2/play3/1570197824.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",CINEDOME JACKIE CHAN (6)
-http://vavoo.net/live2/play3/3282279413.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",CITY TV (1)
 http://vavoo.net/live2/play3/24744607.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",CLASSICA (1)
@@ -2777,8 +2787,8 @@ http://vavoo.net/live2/play3/1346022487.m3u8
 http://vavoo.net/live2/play3/1992797206.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",CRIME INVESTIGATION (7)
 http://vavoo.net/live2/play3/1929153524.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",CRIME+ INVESTIGATION (6)
-http://vavoo.net/live2/play3/4240478721.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",CRIME+ INVESTIGATION [SAT] [] (6)
+http://vavoo.net/live2/play3/1473598898.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",CROTV (6)
 http://vavoo.net/live2/play3/1966968276.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",CURIOSITY CHANNEL (6)
@@ -2797,8 +2807,6 @@ http://vavoo.net/live2/play3/2961846095.m3u8
 http://vavoo.net/live2/play3/2781626432.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAS ERSTE (BACKUP) (1)
 http://vavoo.net/live2/play3/1065010030.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",DAS ERSTE [SAT] [] (6)
-http://vavoo.net/live2/play3/2595606142.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN 1 (1)
 http://vavoo.net/live2/play3/1346436847.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN 1 (1)
@@ -2825,6 +2833,10 @@ http://vavoo.net/live2/play3/2913799408.m3u8
 http://vavoo.net/live2/play3/257775192.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN 1 BAR (6)
 http://vavoo.net/live2/play3/535114214.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",DAZN 10 (MATCH TIME) (1)
+http://vavoo.net/live2/play3/2936413245.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",DAZN 11 (MATCH TIME) (1)
+http://vavoo.net/live2/play3/819765155.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN 12(MATCH TIME) (1)
 http://vavoo.net/live2/play3/4283648988.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN 13 (MATCH TIME) (1)
@@ -2854,6 +2866,8 @@ http://vavoo.net/live2/play3/1063360744.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN 2 BAR (1)
 http://vavoo.net/live2/play3/500589931.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN 2 BAR (1)
+http://vavoo.net/live2/play3/3519818027.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",DAZN 2 BAR (1)
 http://vavoo.net/live2/play3/2996255382.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN 2 BAR (6)
 http://vavoo.net/live2/play3/644353315.m3u8
@@ -2867,6 +2881,8 @@ http://vavoo.net/live2/play3/1484263760.m3u8
 http://vavoo.net/live2/play3/3349320398.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN 6 (MATCH TIME) (1)
 http://vavoo.net/live2/play3/3166441517.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",DAZN 7 (MATCH TIME) (1)
+http://vavoo.net/live2/play3/593925043.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN 8 (MATCH TIME) (1)
 http://vavoo.net/live2/play3/1869814941.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN 9 (MATCH TIME) (1)
@@ -2875,12 +2891,12 @@ http://vavoo.net/live2/play3/4037648131.m3u8
 http://vavoo.net/live2/play3/3075769971.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN BAR 1 (7)
 http://vavoo.net/live2/play3/2487793169.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",DAZN BAR 1 [] (6)
-http://vavoo.net/live2/play3/1474536713.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN BAR 2 (7)
 http://vavoo.net/live2/play3/2396633782.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN BAR 2 (7)
 http://vavoo.net/live2/play3/449294834.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",DAZN BAR 2 [] (6)
+http://vavoo.net/live2/play3/3647775466.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN EUROSPORT 1 (1)
 http://vavoo.net/live2/play3/759108994.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN EUROSPORT 2 (1)
@@ -2905,6 +2921,8 @@ http://vavoo.net/live2/play3/4147458892.m3u8
 http://vavoo.net/live2/play3/1000289234.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN EVENT 2 (1)
 http://vavoo.net/live2/play3/3252924184.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",DAZN EVENT 3 (1)
+http://vavoo.net/live2/play3/222932870.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN EVENT 4 (1)
 http://vavoo.net/live2/play3/126658207.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DAZN EVENT 6 (1)
@@ -2979,10 +2997,6 @@ http://vavoo.net/live2/play3/1660526983.m3u8
 http://vavoo.net/live2/play3/3860309120.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DB LIGA 8 (1)
 http://vavoo.net/live2/play3/3175116374.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",DB LIGA 8 (1)
-http://vavoo.net/live2/play3/1060615724.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",DB LIGA 9 (1)
-http://vavoo.net/live2/play3/2856024597.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DB LIGA 9 (1)
 http://vavoo.net/live2/play3/4087199410.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DELUXE DANCE (6)
@@ -3003,6 +3017,10 @@ http://vavoo.net/live2/play3/263471499.m3u8
 http://vavoo.net/live2/play3/3831613688.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DELUXE ROCK (6)
 http://vavoo.net/live2/play3/117147960.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",DER AKTION R TV (1)
+http://vavoo.net/live2/play3/3343252372.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",DER AKTION R TV (BACKUP) (1)
+http://vavoo.net/live2/play3/1552305783.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DER KLEINE PRINZ (1)
 http://vavoo.net/live2/play3/3375025478.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DER KLEINE RITTER TRENK (1)
@@ -3045,8 +3063,6 @@ http://vavoo.net/live2/play3/701551975.m3u8
 http://vavoo.net/live2/play3/1044005113.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DISNEY CHANNEL (1)
 http://vavoo.net/live2/play3/169693574.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",DISNEY CINEMAGIC (1)
-http://vavoo.net/live2/play3/2117081170.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DISNEY JUNIOR (7)
 http://vavoo.net/live2/play3/2039728224.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DISNEY JUNIOR (BACKUP) (1)
@@ -3062,15 +3078,17 @@ http://vavoo.net/live2/play3/1700800196.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DMAX (1)
 http://vavoo.net/live2/play3/794036278.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DMAX (1)
-http://vavoo.net/live2/play3/3290727951.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",DMAX (1)
 http://vavoo.net/live2/play3/2148882379.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",DMAX (6)
+http://vavoo.net/live2/play3/635686224.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DMAX (7)
 http://vavoo.net/live2/play3/1520100498.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DMAX (BACKUP) (1)
 http://vavoo.net/live2/play3/2057161234.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DMAX (BACKUP) (1)
 http://vavoo.net/live2/play3/3700357409.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",DOKUMENTATION (1)
+http://vavoo.net/live2/play3/1964743431.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DOKUSAT (6)
 http://vavoo.net/live2/play3/1325745142.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DR RAMASJANG (1)
@@ -3093,14 +3111,10 @@ http://vavoo.net/live2/play3/107470865.m3u8
 http://vavoo.net/live2/play3/2947459557.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DYN SPORT 1 (7)
 http://vavoo.net/live2/play3/493970639.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",DYN SPORT 10 (6)
-http://vavoo.net/live2/play3/1053421622.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DYN SPORT 11 (6)
 http://vavoo.net/live2/play3/61462918.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DYN SPORT 12 (6)
 http://vavoo.net/live2/play3/1141482326.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",DYN SPORT 14 (6)
-http://vavoo.net/live2/play3/3410581238.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DYN SPORT 19 (6)
 http://vavoo.net/live2/play3/869896775.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DYN SPORT 2 (1)
@@ -3109,8 +3123,6 @@ http://vavoo.net/live2/play3/2296965106.m3u8
 http://vavoo.net/live2/play3/3893285685.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DYN SPORT 2 (7)
 http://vavoo.net/live2/play3/1523654175.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",DYN SPORT 21 (6)
-http://vavoo.net/live2/play3/2235411240.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DYN SPORT 22 (6)
 http://vavoo.net/live2/play3/3265122808.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DYN SPORT 23 (6)
@@ -3121,8 +3133,6 @@ http://vavoo.net/live2/play3/1891438056.m3u8
 http://vavoo.net/live2/play3/3580820101.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DYN SPORT 4 (6)
 http://vavoo.net/live2/play3/1733174933.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",DYN SPORT 5 (7)
-http://vavoo.net/live2/play3/3908157967.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DYN SPORT 6 (6)
 http://vavoo.net/live2/play3/495875573.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",DYN SPORT 6 (7)
@@ -3189,6 +3199,10 @@ http://vavoo.net/live2/play3/2694157128.m3u8
 http://vavoo.net/live2/play3/3346505044.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",EAGLE PJ MASKS (1)
 http://vavoo.net/live2/play3/349803180.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",EB COLLECTION KUNG FU PANDA (6)
+http://vavoo.net/live2/play3/1047614386.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",EB COLLECTION TERMINATOR (6)
+http://vavoo.net/live2/play3/761029313.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",EBS+ (6)
 http://vavoo.net/live2/play3/4016932008.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",ECHT JETZT (6)
@@ -3233,6 +3247,8 @@ http://vavoo.net/live2/play3/662162280.m3u8
 http://vavoo.net/live2/play3/1224726847.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 1 (1)
 http://vavoo.net/live2/play3/2285278357.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 1 (6)
+http://vavoo.net/live2/play3/1222315896.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 1 (BACKUP 2) (1)
 http://vavoo.net/live2/play3/2876480347.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 1 (BACKUP 3) (1)
@@ -3253,8 +3269,6 @@ http://vavoo.net/live2/play3/2769375850.m3u8
 http://vavoo.net/live2/play3/519763885.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 2 (1)
 http://vavoo.net/live2/play3/2747818556.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 2 (6)
-http://vavoo.net/live2/play3/259749288.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 2 (BACKUP 2) (1)
 http://vavoo.net/live2/play3/136650226.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 2 (BACKUP 3) (1)
@@ -3275,12 +3289,18 @@ http://vavoo.net/live2/play3/1428325151.m3u8
 http://vavoo.net/live2/play3/334800555.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 360 10 (1)
 http://vavoo.net/live2/play3/3844032236.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 360 11 (1)
+http://vavoo.net/live2/play3/3632230236.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 360 13 (1)
+http://vavoo.net/live2/play3/2730441788.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 360 14 (1)
 http://vavoo.net/live2/play3/278913068.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 360 15 (1)
 http://vavoo.net/live2/play3/771738012.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 360 16 (1)
 http://vavoo.net/live2/play3/1784656716.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 360 2 (1)
+http://vavoo.net/live2/play3/1414847611.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 360 3 (1)
 http://vavoo.net/live2/play3/1765078475.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",EUROSPORT 360 4 (1)
@@ -3309,8 +3329,6 @@ http://vavoo.net/live2/play3/2176509151.m3u8
 http://vavoo.net/live2/play3/4189467214.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",FC BAYERN TV (BACKUP) (1)
 http://vavoo.net/live2/play3/4008530795.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",FEUERWEHRMANN SAM TV (1)
-http://vavoo.net/live2/play3/3117831607.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",FILM 24/7 ACTION (1)
 http://vavoo.net/live2/play3/1331714550.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",FILM 24/7 ARNOLD SCHWARZENEGGER (1)
@@ -3509,16 +3527,18 @@ http://vavoo.net/live2/play3/4013755273.m3u8
 http://vavoo.net/live2/play3/666069046.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",HISTORY (6)
 http://vavoo.net/live2/play3/1310655423.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",HISTORY [SAT] [] (6)
-http://vavoo.net/live2/play3/1053833984.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",HR (1)
 http://vavoo.net/live2/play3/180120911.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",HR FERNSEHEN (6)
+http://vavoo.net/live2/play3/866580164.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",HR FERNSEHEN (7)
 http://vavoo.net/live2/play3/4034313129.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",HR-FERNSEHEN (1)
 http://vavoo.net/live2/play3/1583736075.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",HR-FERNSEHEN (BACKUP) (1)
 http://vavoo.net/live2/play3/3578764950.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",HSE (6)
+http://vavoo.net/live2/play3/1901642755.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",HSE (7)
 http://vavoo.net/live2/play3/207666328.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",HSE 24 EXTRA (7)
@@ -3549,16 +3569,16 @@ http://vavoo.net/live2/play3/3034079010.m3u8
 http://vavoo.net/live2/play3/122376869.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",JUNIOR (1)
 http://vavoo.net/live2/play3/788796757.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",JUNIOR (1)
-http://vavoo.net/live2/play3/1402056834.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",JUNIOR (BACKUP) (1)
+http://vavoo.net/live2/play3/2097907981.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",JUST FISHING (6)
 http://vavoo.net/live2/play3/2079679053.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",JUWELO (6)
+http://vavoo.net/live2/play3/1082248748.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",JUWELO TV (7)
 http://vavoo.net/live2/play3/1727959936.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",K-TV (1)
 http://vavoo.net/live2/play3/709698855.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",K-TV (6)
-http://vavoo.net/live2/play3/2606677584.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",KABEL 1 (1)
 http://vavoo.net/live2/play3/133606649.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",KABEL 1 (1)
@@ -3607,14 +3627,12 @@ http://vavoo.net/live2/play3/1978971661.m3u8
 http://vavoo.net/live2/play3/162124518.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",KIKA (1)
 http://vavoo.net/live2/play3/3645283043.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",KIKA (6)
-http://vavoo.net/live2/play3/3303484794.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",KIKA (7)
 http://vavoo.net/live2/play3/3147695288.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",KINDER SENDER (1)
-http://vavoo.net/live2/play3/1057265460.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",KINDERM RCHEN 1 (1)
 http://vavoo.net/live2/play3/3130154617.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",KINOWELT TV (1)
+http://vavoo.net/live2/play3/497585717.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",KINOWELT TV (6)
 http://vavoo.net/live2/play3/3932731827.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",KINOWELT TV (7)
@@ -3791,6 +3809,8 @@ http://vavoo.net/live2/play3/2616132465.m3u8
 http://vavoo.net/live2/play3/234577386.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",MASHA UND DER B R (1)
 http://vavoo.net/live2/play3/2403875880.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",MAX KINO (1)
+http://vavoo.net/live2/play3/3472371261.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",MAX KINO 2 (1)
 http://vavoo.net/live2/play3/2956972870.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",MAX KINO 3 (1)
@@ -3934,6 +3954,8 @@ http://vavoo.net/live2/play3/1775161524.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",NAT GEO WILD (1)
 http://vavoo.net/live2/play3/2136856572.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",NAT GEO WILD (1)
+http://vavoo.net/live2/play3/3217400958.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",NAT GEO WILD (1)
 http://vavoo.net/live2/play3/3491530753.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",NAT GEO WILD (6)
 http://vavoo.net/live2/play3/3501325497.m3u8
@@ -3955,6 +3977,8 @@ http://vavoo.net/live2/play3/1523293397.m3u8
 http://vavoo.net/live2/play3/2745430035.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",NDR FERNSEHEN (1)
 http://vavoo.net/live2/play3/122860021.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",NDR FERNSEHEN (6)
+http://vavoo.net/live2/play3/10515081.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",NICK (1)
 http://vavoo.net/live2/play3/1390854260.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",NICK JR (1)
@@ -4145,16 +4169,12 @@ http://vavoo.net/live2/play3/1724125520.m3u8
 http://vavoo.net/live2/play3/3025369861.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",PHOENIX (BACKUP) (1)
 http://vavoo.net/live2/play3/444670647.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",PJ MASKS (1)
-http://vavoo.net/live2/play3/2423247500.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",PLANET (6)
 http://vavoo.net/live2/play3/4169314346.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",PLANET (7)
 http://vavoo.net/live2/play3/3797660887.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",PLUTO TV MTV (6)
 http://vavoo.net/live2/play3/3512714670.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",PLUTO TV N24 DOKU (6)
-http://vavoo.net/live2/play3/3140579410.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",PLUTO TV NICK (6)
 http://vavoo.net/live2/play3/2317754713.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",POPCORN SELECT 1 (6)
@@ -4169,8 +4189,6 @@ http://vavoo.net/live2/play3/3079688231.m3u8
 http://vavoo.net/live2/play3/4029688567.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",POPCORN SELECT 7 (6)
 http://vavoo.net/live2/play3/3444572999.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",POPCORN SELECT 9 (6)
-http://vavoo.net/live2/play3/1918942502.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",PRIME (6)
 http://vavoo.net/live2/play3/2151250011.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",PRIME EVENT INFO (6)
@@ -4195,8 +4213,6 @@ http://vavoo.net/live2/play3/1828129892.m3u8
 http://vavoo.net/live2/play3/4186651892.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",PRO 7 MAXX (7)
 http://vavoo.net/live2/play3/2572371103.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",PRO SIEBEN (1)
-http://vavoo.net/live2/play3/3636040401.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",PRO7 FUN (1)
 http://vavoo.net/live2/play3/3999710514.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",PRO7 MAXX (1)
@@ -4255,8 +4271,8 @@ http://vavoo.net/live2/play3/233231403.m3u8
 http://vavoo.net/live2/play3/113200138.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RAKUTEN TV CRIME SERIES GERMANY (6)
 http://vavoo.net/live2/play3/3289361213.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",RAKUTEN TV FAMILY MOVIES GERMANY (6)
-http://vavoo.net/live2/play3/4205397095.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",RAKUTEN TV DRAMA MOVIES GERMANY (6)
+http://vavoo.net/live2/play3/3542781020.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RAKUTEN TV ROMANCE MOVIES GERMANY (6)
 http://vavoo.net/live2/play3/1490031901.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RAKUTEN TV THRILLERS GERMANY (6)
@@ -4289,6 +4305,8 @@ http://vavoo.net/live2/play3/2285641551.m3u8
 http://vavoo.net/live2/play3/427642906.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RFH TV (7)
 http://vavoo.net/live2/play3/84689081.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",RFO (6)
+http://vavoo.net/live2/play3/2875034634.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RFO (7)
 http://vavoo.net/live2/play3/3597005969.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RFO ROSENHEIM (6)
@@ -4327,6 +4345,8 @@ http://vavoo.net/live2/play3/2728119673.m3u8
 http://vavoo.net/live2/play3/583669195.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL (1)
 http://vavoo.net/live2/play3/232428164.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",RTL (6)
+http://vavoo.net/live2/play3/2732807498.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL (BACKUP 2) (1)
 http://vavoo.net/live2/play3/508886396.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL (BACKUP) (1)
@@ -4369,8 +4389,6 @@ http://vavoo.net/live2/play3/1949189696.m3u8
 http://vavoo.net/live2/play3/4154830551.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL LIVING (BACKUP) (1)
 http://vavoo.net/live2/play3/1164268754.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",RTL LUXEMBOURG 2 (7)
-http://vavoo.net/live2/play3/3595908659.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL NITRO (1)
 http://vavoo.net/live2/play3/1104227509.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL NITRO (1)
@@ -4395,6 +4413,8 @@ http://vavoo.net/live2/play3/1239232735.m3u8
 http://vavoo.net/live2/play3/1414581667.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL UP (1)
 http://vavoo.net/live2/play3/677761203.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",RTL UP (6)
+http://vavoo.net/live2/play3/1572144716.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL UP (7)
 http://vavoo.net/live2/play3/1198260913.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL ZWEI (1)
@@ -4409,14 +4429,16 @@ http://vavoo.net/live2/play3/3993973004.m3u8
 http://vavoo.net/live2/play3/3881700210.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ EVENT 2 (6)
 http://vavoo.net/live2/play3/2846837724.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",RTL+ EVENT 3 (6)
+http://vavoo.net/live2/play3/2496619116.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ EVENT 4 (6)
 http://vavoo.net/live2/play3/653246076.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",RTL+ EVENT 5 (6)
-http://vavoo.net/live2/play3/462395340.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ EVENT 6 (6)
 http://vavoo.net/live2/play3/1546644764.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ EVENT 7 (6)
 http://vavoo.net/live2/play3/1632617644.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",RTL+ EVENT 8 (6)
+http://vavoo.net/live2/play3/3810481021.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ EVENT 9 (6)
 http://vavoo.net/live2/play3/3732896461.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ HUNDKATZEMAUS (6)
@@ -4441,12 +4463,16 @@ http://vavoo.net/live2/play3/840010332.m3u8
 http://vavoo.net/live2/play3/3689230926.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 10 (1)
 http://vavoo.net/live2/play3/2024849174.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 10 [LIVE DURING EVENTS ONLY] (7)
+http://vavoo.net/live2/play3/1530516890.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 2 (1)
 http://vavoo.net/live2/play3/702188030.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 2 (6)
 http://vavoo.net/live2/play3/48717032.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 2 (BACKUP) (1)
 http://vavoo.net/live2/play3/1316007815.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 2 [LIVE DURING EVENTS ONLY] (7)
+http://vavoo.net/live2/play3/3368880957.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 3 (1)
 http://vavoo.net/live2/play3/347775054.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 3 (6)
@@ -4459,6 +4485,8 @@ http://vavoo.net/live2/play3/2795142238.m3u8
 http://vavoo.net/live2/play3/2376575304.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 4 (BACKUP) (1)
 http://vavoo.net/live2/play3/3065177137.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 4 [LIVE DURING EVENTS ONLY] (7)
+http://vavoo.net/live2/play3/4003297755.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 5 (1)
 http://vavoo.net/live2/play3/2616874478.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 5 (6)
@@ -4475,10 +4503,6 @@ http://vavoo.net/live2/play3/4150786600.m3u8
 http://vavoo.net/live2/play3/1474044060.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 6 [LIVE DURING EVENTS ONLY] (7)
 http://vavoo.net/live2/play3/4082280569.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 7 (1)
-http://vavoo.net/live2/play3/3778676366.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 7 [LIVE DURING EVENTS ONLY] (7)
-http://vavoo.net/live2/play3/4256514216.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 8 (1)
 http://vavoo.net/live2/play3/1667928415.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 8 (6)
@@ -4487,8 +4511,6 @@ http://vavoo.net/live2/play3/1213678665.m3u8
 http://vavoo.net/live2/play3/2721946647.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 9 (1)
 http://vavoo.net/live2/play3/1577761007.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 9 (6)
-http://vavoo.net/live2/play3/1966566905.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL+ SPORT EVENT 9 [LIVE DURING EVENTS ONLY] (7)
 http://vavoo.net/live2/play3/2899997894.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RTL2 AUSTRIA (1)
@@ -4506,43 +4528,43 @@ http://vavoo.net/live2/play3/67808734.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",RWE ERFURT (6)
 http://vavoo.net/live2/play3/92671028.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 1 (1)
-http://vavoo.net/live2/play3/173311091.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 1 (1)
 http://vavoo.net/live2/play3/2525079634.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 10 (1)
 http://vavoo.net/live2/play3/4242909772.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 10 (1)
-http://vavoo.net/live2/play3/2659830919.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 11 (1)
-http://vavoo.net/live2/play3/3953049103.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 11 (1)
-http://vavoo.net/live2/play3/1378077721.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 2 (1)
 http://vavoo.net/live2/play3/869906614.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 2 (1)
+http://vavoo.net/live2/play3/403615665.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 3 (1)
 http://vavoo.net/live2/play3/3567562543.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 3 (MATCH TIME) (1)
 http://vavoo.net/live2/play3/1994192997.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 4 (1)
 http://vavoo.net/live2/play3/1086570812.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 4 (1)
+http://vavoo.net/live2/play3/3730941494.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 5 (1)
 http://vavoo.net/live2/play3/1471731071.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 5 (1)
+http://vavoo.net/live2/play3/315336360.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 6 (1)
 http://vavoo.net/live2/play3/1849027002.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 6 (1)
+http://vavoo.net/live2/play3/2621743435.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 7 (1)
 http://vavoo.net/live2/play3/2035219961.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 7 (1)
 http://vavoo.net/live2/play3/1357816277.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 8 (1)
 http://vavoo.net/live2/play3/2801218088.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 8 (1)
+http://vavoo.net/live2/play3/2312024953.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 9 (1)
 http://vavoo.net/live2/play3/2978752107.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT 9 (1)
 http://vavoo.net/live2/play3/1164227559.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT F1 (1)
 http://vavoo.net/live2/play3/3336659461.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT LIGA (1)
-http://vavoo.net/live2/play3/1418511445.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT MIX (1)
 http://vavoo.net/live2/play3/1403681669.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",S. SPORT MIX (1)
@@ -4737,8 +4759,6 @@ http://vavoo.net/live2/play3/314563965.m3u8
 http://vavoo.net/live2/play3/2760602887.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY 1 (1)
 http://vavoo.net/live2/play3/771256431.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",SKY 1 (1)
-http://vavoo.net/live2/play3/2193174418.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY 1 (7)
 http://vavoo.net/live2/play3/1751787800.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY 1 (BACKUP) (1)
@@ -4763,6 +4783,8 @@ http://vavoo.net/live2/play3/3714049053.m3u8
 http://vavoo.net/live2/play3/3504561540.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY ATLANTIC (1)
 http://vavoo.net/live2/play3/2141323897.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY ATLANTIC (6)
+http://vavoo.net/live2/play3/1213433745.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY ATLANTIC (7)
 http://vavoo.net/live2/play3/2340670204.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY ATLANTIC (BACKUP 2) (1)
@@ -4789,8 +4811,6 @@ http://vavoo.net/live2/play3/3362263722.m3u8
 http://vavoo.net/live2/play3/634011442.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY BOX DOCU (1)
 http://vavoo.net/live2/play3/821753191.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",SKY BOX DOCU (6)
-http://vavoo.net/live2/play3/1835349795.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY BOX DRAMA (1)
 http://vavoo.net/live2/play3/3739835247.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY BOX DRAMA (6)
@@ -4933,8 +4953,6 @@ http://vavoo.net/live2/play3/2664312835.m3u8
 http://vavoo.net/live2/play3/831483902.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY BUNDESLIGA 10 (BACKUP 2) (1)
 http://vavoo.net/live2/play3/3934518884.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",SKY BUNDESLIGA 10 (BACKUP) (1)
-http://vavoo.net/live2/play3/3177605311.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY BUNDESLIGA 10 (MATCH TIME) (7)
 http://vavoo.net/live2/play3/454539383.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY BUNDESLIGA 10 (ONLY DURING EVENTS) (7)
@@ -5051,6 +5069,8 @@ http://vavoo.net/live2/play3/4031812330.m3u8
 http://vavoo.net/live2/play3/1595002135.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY BUNDESLIGA 8 (BACKUP 2) (1)
 http://vavoo.net/live2/play3/178643918.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY BUNDESLIGA 8 (BACKUP) (1)
+http://vavoo.net/live2/play3/4037225133.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY BUNDESLIGA 8 (MATCH TIME) (7)
 http://vavoo.net/live2/play3/2762112356.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY BUNDESLIGA 8 (ONLY DURING EVENTS) (7)
@@ -5061,8 +5081,6 @@ http://vavoo.net/live2/play3/444779017.m3u8
 http://vavoo.net/live2/play3/3451861494.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY BUNDESLIGA 9 (1)
 http://vavoo.net/live2/play3/3878389417.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",SKY BUNDESLIGA 9 (1)
-http://vavoo.net/live2/play3/1214962004.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY BUNDESLIGA 9 (7)
 http://vavoo.net/live2/play3/3380878868.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY BUNDESLIGA 9 (BACKUP) (1)
@@ -5087,6 +5105,8 @@ http://vavoo.net/live2/play3/3962342087.m3u8
 http://vavoo.net/live2/play3/4140398534.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY CINEMA ACTION (1)
 http://vavoo.net/live2/play3/3251224651.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY CINEMA ACTION (1)
+http://vavoo.net/live2/play3/3934131782.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY CINEMA ACTION (1)
 http://vavoo.net/live2/play3/1854447542.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY CINEMA ACTION (6)
@@ -5161,6 +5181,8 @@ http://vavoo.net/live2/play3/2331906255.m3u8
 http://vavoo.net/live2/play3/3650034867.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY CINEMA HITS (7)
 http://vavoo.net/live2/play3/2130689902.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY CINEMA KRIMI (6)
+http://vavoo.net/live2/play3/1878796449.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY CINEMA NOSTALGIE (7)
 http://vavoo.net/live2/play3/29738879.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY CINEMA PREMIEREN (1)
@@ -5220,19 +5242,15 @@ http://vavoo.net/live2/play3/2563154037.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY CLASSICS (1)
 http://vavoo.net/live2/play3/2843465399.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY COMEDY (1)
-http://vavoo.net/live2/play3/2337929760.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",SKY COMEDY (1)
-http://vavoo.net/live2/play3/3449280759.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",SKY COMEDY (1)
 http://vavoo.net/live2/play3/1977732328.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",SKY COMEDY (1)
-http://vavoo.net/live2/play3/1783272659.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY CRIME (1)
 http://vavoo.net/live2/play3/1054042790.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY CRIME (1)
 http://vavoo.net/live2/play3/1881909238.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY CRIME (1)
 http://vavoo.net/live2/play3/3968194850.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY CRIME (6)
+http://vavoo.net/live2/play3/4064931426.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY DOCUMENTARIES (1)
 http://vavoo.net/live2/play3/2091375723.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY DOCUMENTARIES (1)
@@ -5255,26 +5273,26 @@ http://vavoo.net/live2/play3/1935707841.m3u8
 http://vavoo.net/live2/play3/2592120252.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY HITS (6)
 http://vavoo.net/live2/play3/655217723.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",SKY JUNIOR (1)
-http://vavoo.net/live2/play3/446346560.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY KRIMI (1)
 http://vavoo.net/live2/play3/1869613335.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY KRIMI (1)
 http://vavoo.net/live2/play3/813996919.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY KRIMI (1)
 http://vavoo.net/live2/play3/2680538250.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY KRIMI (6)
+http://vavoo.net/live2/play3/2355208571.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY KRIMI (7)
 http://vavoo.net/live2/play3/2389046887.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY KRIMI (BACKUP 2) (1)
 http://vavoo.net/live2/play3/3692671393.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY KRIMI (BACKUP) (1)
 http://vavoo.net/live2/play3/2969860284.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY KRIMI (BACKUP) (1)
+http://vavoo.net/live2/play3/3979079292.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY NATURE (1)
 http://vavoo.net/live2/play3/1699811246.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY NATURE (1)
 http://vavoo.net/live2/play3/762506916.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",SKY NATURE (6)
-http://vavoo.net/live2/play3/2979356473.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY NATURE (7)
 http://vavoo.net/live2/play3/3176094807.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY NATURE (BACKUP) (1)
@@ -5312,6 +5330,8 @@ http://vavoo.net/live2/play3/2276831746.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY REPLAY (7)
 http://vavoo.net/live2/play3/2339352940.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY REPLAY (FOX) (1)
+http://vavoo.net/live2/play3/4101674354.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY REPLAY (FOX) (1)
 http://vavoo.net/live2/play3/1289476621.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT (1)
 http://vavoo.net/live2/play3/283510209.m3u8
@@ -5343,6 +5363,8 @@ http://vavoo.net/live2/play3/2327898350.m3u8
 http://vavoo.net/live2/play3/1917658583.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT 13 (MULTIAUDIO) (7)
 http://vavoo.net/live2/play3/156477236.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT 14 (MULTIAUDIO) (7)
+http://vavoo.net/live2/play3/1622417772.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT 2 (1)
 http://vavoo.net/live2/play3/2760530601.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT 2 (1)
@@ -5409,14 +5431,18 @@ http://vavoo.net/live2/play3/1588084917.m3u8
 http://vavoo.net/live2/play3/3180114266.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT PREMIERE 10 (6)
 http://vavoo.net/live2/play3/1694858291.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT PREMIERE 11 (6)
-http://vavoo.net/live2/play3/1483036035.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT PREMIERE 12 (6)
+http://vavoo.net/live2/play3/533016403.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT PREMIERE 13 (6)
+http://vavoo.net/live2/play3/581240547.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT PREMIERE 14 (6)
+http://vavoo.net/live2/play3/2424691443.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT PREMIERE 15 (6)
 http://vavoo.net/live2/play3/2917528387.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT PREMIERE 16 (6)
 http://vavoo.net/live2/play3/3930425747.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT PREMIERE 17 (6)
-http://vavoo.net/live2/play3/3609567267.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT PREMIERE 18 (6)
+http://vavoo.net/live2/play3/1433745394.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT PREMIERE 19 (6)
 http://vavoo.net/live2/play3/1746214466.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT PREMIERE 2 (6)
@@ -5437,10 +5463,10 @@ http://vavoo.net/live2/play3/852247802.m3u8
 http://vavoo.net/live2/play3/2963067691.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT PREMIERE 9 (6)
 http://vavoo.net/live2/play3/2382166683.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT PREMIERE VITRINE (6)
+http://vavoo.net/live2/play3/1046985832.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SELECT PROGRAMM BERSICHT (1)
 http://vavoo.net/live2/play3/2777266633.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",SKY SERIEN & SHOWS (1)
-http://vavoo.net/live2/play3/313699292.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SHOWCASE (1)
 http://vavoo.net/live2/play3/3598812563.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SHOWCASE (6)
@@ -5458,6 +5484,8 @@ http://vavoo.net/live2/play3/291076412.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SPORT 1 (1)
 http://vavoo.net/live2/play3/2621852487.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SPORT 1 (1)
+http://vavoo.net/live2/play3/3818247654.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY SPORT 1 (1)
 http://vavoo.net/live2/play3/856102074.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SPORT 1 (6)
 http://vavoo.net/live2/play3/1046831603.m3u8
@@ -5467,12 +5495,12 @@ http://vavoo.net/live2/play3/2032791269.m3u8
 http://vavoo.net/live2/play3/1996350892.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SPORT 1 [LIVE DURING EVENTS ONLY] (7)
 http://vavoo.net/live2/play3/1385766515.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",SKY SPORT 10 (1)
-http://vavoo.net/live2/play3/872699913.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SPORT 10 (6)
 http://vavoo.net/live2/play3/3398209199.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SPORT 10 [LIVE DURING EVENTS ONLY] (7)
 http://vavoo.net/live2/play3/64546215.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SKY SPORT 11 (1)
+http://vavoo.net/live2/play3/4172175511.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SPORT 11 [LIVE DURING EVENTS ONLY] (7)
 http://vavoo.net/live2/play3/222236022.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SPORT 2 (1)
@@ -5579,8 +5607,6 @@ http://vavoo.net/live2/play3/186459506.m3u8
 http://vavoo.net/live2/play3/1413792937.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SPORT AUSTRIA 3 (1)
 http://vavoo.net/live2/play3/476459313.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",SKY SPORT EXTREME SPORTS (1)
-http://vavoo.net/live2/play3/4168541238.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SPORT F1 (1)
 http://vavoo.net/live2/play3/1819080331.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SKY SPORT F1 (1)
@@ -5673,8 +5699,6 @@ http://vavoo.net/live2/play3/3819519883.m3u8
 http://vavoo.net/live2/play3/2418542754.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SONNENKLAR TV (1)
 http://vavoo.net/live2/play3/3618304940.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",SONNENKLAR TV (6)
-http://vavoo.net/live2/play3/3495440592.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SONNENKLAR TV (7)
 http://vavoo.net/live2/play3/4215383566.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SONY ANIXE (1)
@@ -5785,14 +5809,20 @@ http://vavoo.net/live2/play3/185551621.m3u8
 http://vavoo.net/live2/play3/913269429.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 2 (1)
 http://vavoo.net/live2/play3/2408329622.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 20 (1)
+http://vavoo.net/live2/play3/3186324074.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 21 (1)
 http://vavoo.net/live2/play3/2156616666.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 22 (1)
+http://vavoo.net/live2/play3/3341492490.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 23 (1)
 http://vavoo.net/live2/play3/4199221434.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 24 (1)
 http://vavoo.net/live2/play3/1215026346.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 25 (1)
 http://vavoo.net/live2/play3/1963719962.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 26 (1)
+http://vavoo.net/live2/play3/850102218.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 27 (1)
 http://vavoo.net/live2/play3/265006714.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 28 (1)
@@ -5819,12 +5849,16 @@ http://vavoo.net/live2/play3/4193735791.m3u8
 http://vavoo.net/live2/play3/3298262495.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 38 (1)
 http://vavoo.net/live2/play3/1187506702.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 39 (1)
+http://vavoo.net/live2/play3/2074592190.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 4 (1)
 http://vavoo.net/live2/play3/13419574.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 40 (1)
 http://vavoo.net/live2/play3/1806864759.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 5 (1)
 http://vavoo.net/live2/play3/1034743174.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 6 (1)
+http://vavoo.net/live2/play3/2047645526.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 7 (1)
 http://vavoo.net/live2/play3/1198309094.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SPORTDEUTSCHLAND EVENT 8 (1)
@@ -5849,6 +5883,8 @@ http://vavoo.net/live2/play3/3087167064.m3u8
 http://vavoo.net/live2/play3/4117685823.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SR FERNSEHEN (6)
 http://vavoo.net/live2/play3/2405098471.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SRF (6)
+http://vavoo.net/live2/play3/2558371138.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",STAR WARS CHANNEL (6)
 http://vavoo.net/live2/play3/2382681410.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",STINGRAY CLASSICA (1)
@@ -5869,6 +5905,8 @@ http://vavoo.net/live2/play3/3688473646.m3u8
 http://vavoo.net/live2/play3/1865792210.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SUPER RTL (1)
 http://vavoo.net/live2/play3/1661190620.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",SUPER RTL (1)
+http://vavoo.net/live2/play3/3228886319.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SUPER RTL (7)
 http://vavoo.net/live2/play3/1077497828.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",SUPER RTL (BACKUP) (1)
@@ -5999,6 +6037,10 @@ http://vavoo.net/live2/play3/1706108680.m3u8
 http://vavoo.net/live2/play3/684314152.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",TLC (6)
 http://vavoo.net/live2/play3/2900784983.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",TNT COMEDY (1)
+http://vavoo.net/live2/play3/1800539046.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",TNT COMEDY (1)
+http://vavoo.net/live2/play3/2363898479.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",TNT FILM (1)
 http://vavoo.net/live2/play3/3298139173.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",TNT FILM (1)
@@ -6111,6 +6153,8 @@ http://vavoo.net/live2/play3/2099765212.m3u8
 http://vavoo.net/live2/play3/2472642660.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",VOX (6)
 http://vavoo.net/live2/play3/2866655811.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",VOX (7)
+http://vavoo.net/live2/play3/3622161112.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",VOX (BACKUP 2) (1)
 http://vavoo.net/live2/play3/607387506.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",VOX (BACKUP) (1)
@@ -6171,16 +6215,18 @@ http://vavoo.net/live2/play3/4220633716.m3u8
 http://vavoo.net/live2/play3/640709849.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",WDR FERNSEHEN AACHEN (6)
 http://vavoo.net/live2/play3/4027035620.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",WDR FERNSEHEN BIELEFELD (6)
+http://vavoo.net/live2/play3/640496589.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",WDR FERNSEHEN BONN (6)
 http://vavoo.net/live2/play3/4063058230.m3u8
-#EXTINF:-1 tvg-id="" group-title="Germany",WDR FERNSEHEN DORTMUND (6)
-http://vavoo.net/live2/play3/317792582.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",WDR FERNSEHEN DUISBURG (6)
 http://vavoo.net/live2/play3/252903491.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",WDR FERNSEHEN DÜSSELDORF (6)
 http://vavoo.net/live2/play3/2899916123.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",WDR FERNSEHEN ESSEN (6)
 http://vavoo.net/live2/play3/1142418022.m3u8
+#EXTINF:-1 tvg-id="" group-title="Germany",WDR FERNSEHEN SIEGEN (6)
+http://vavoo.net/live2/play3/1487086919.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",WDR FERNSEHEN WUPPERTAL (6)
 http://vavoo.net/live2/play3/3516038946.m3u8
 #EXTINF:-1 tvg-id="" group-title="Germany",WEDO MOVIES (6)
@@ -6374,6 +6420,8 @@ http://vavoo.net/live2/play3/1551731280.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",AMAZON PRIME 3 [LIVE DURING EVENTS ONLY] (7)
 http://vavoo.net/live2/play3/1392320880.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",AMAZON PRIME 4 (1)
+http://vavoo.net/live2/play3/2586954330.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",AMAZON PRIME 4 (1)
 http://vavoo.net/live2/play3/941418393.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",AMAZON PRIME 5 (1)
 http://vavoo.net/live2/play3/1453050564.m3u8
@@ -6395,8 +6443,6 @@ http://vavoo.net/live2/play3/348048825.m3u8
 http://vavoo.net/live2/play3/26336092.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",AMAZON PRIME 7 [LIVE DURING EVENTS ONLY] (7)
 http://vavoo.net/live2/play3/1768063540.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",AMAZON PRIME 8 (1)
-http://vavoo.net/live2/play3/3449741077.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",AMAZON PRIME 8 (1)
 http://vavoo.net/live2/play3/3727168653.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",AMAZON PRIME 8 [LIVE DURING EVENTS ONLY] (7)
@@ -6585,8 +6631,6 @@ http://vavoo.net/live2/play3/2314271385.m3u8
 http://vavoo.net/live2/play3/2346958056.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",BET (1)
 http://vavoo.net/live2/play3/2773425176.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",BET (6)
-http://vavoo.net/live2/play3/790283791.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",BET (7)
 http://vavoo.net/live2/play3/1004650317.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",BEYBLADE (6)
@@ -6673,14 +6717,14 @@ http://vavoo.net/live2/play3/975685108.m3u8
 http://vavoo.net/live2/play3/63527857.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",C8 (7)
 http://vavoo.net/live2/play3/4098717505.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",CA: PRISE (1)
-http://vavoo.net/live2/play3/2911032154.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",CA: SUPER ECRAN 1 (1)
-http://vavoo.net/live2/play3/1211144127.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",CA: CANAL D (1)
+http://vavoo.net/live2/play3/469192959.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CANAL (1)
 http://vavoo.net/live2/play3/2641610486.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CANAL + (7)
 http://vavoo.net/live2/play3/3483866123.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",CANAL + LIGUE 1 (7)
+http://vavoo.net/live2/play3/3717538119.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CANAL + SPORTS 1 (7)
 http://vavoo.net/live2/play3/2307221187.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CANAL ALPHA (7)
@@ -6733,6 +6777,8 @@ http://vavoo.net/live2/play3/2126628468.m3u8
 http://vavoo.net/live2/play3/1154892358.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CANAL PLAY 3 (1)
 http://vavoo.net/live2/play3/3026311234.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",CANAL PLAY 3 (6)
+http://vavoo.net/live2/play3/1134686148.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CANAL PLAY 3 (7)
 http://vavoo.net/live2/play3/1403868677.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CANAL PLAY 4 (1)
@@ -6801,8 +6847,6 @@ http://vavoo.net/live2/play3/821044379.m3u8
 http://vavoo.net/live2/play3/3655983806.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CANAL+ BOX OFFICE (7)
 http://vavoo.net/live2/play3/972384002.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",CANAL+ CINEMA (6)
-http://vavoo.net/live2/play3/3980730104.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CANAL+ CINEMA (7)
 http://vavoo.net/live2/play3/781538197.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CANAL+ CINEMA (7)
@@ -6967,6 +7011,8 @@ http://vavoo.net/live2/play3/364512830.m3u8
 http://vavoo.net/live2/play3/1377467630.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CANALPLAY 13 (6)
 http://vavoo.net/live2/play3/1870288222.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",CANALPLAY 15 (6)
+http://vavoo.net/live2/play3/3761938686.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CANALPLAY 16 (6)
 http://vavoo.net/live2/play3/2811943470.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CANALPLAY 18 (6)
@@ -7113,6 +7159,8 @@ http://vavoo.net/live2/play3/372000054.m3u8
 http://vavoo.net/live2/play3/3088532826.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CLASSICC (1)
 http://vavoo.net/live2/play3/1183366377.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",CLIQUE TV (7)
+http://vavoo.net/live2/play3/3663666582.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CLIQUE.TV (1)
 http://vavoo.net/live2/play3/1993605667.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",CLIQUE.TV (1)
@@ -7149,6 +7197,8 @@ http://vavoo.net/live2/play3/2466604565.m3u8
 http://vavoo.net/live2/play3/2587190923.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",DAZN 3 LEAUGE 1 (6)
 http://vavoo.net/live2/play3/121276413.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",DAZN ELEVENT1 (7)
+http://vavoo.net/live2/play3/106924136.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",DAZN ELEVENT1. (7)
 http://vavoo.net/live2/play3/1676882744.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",DAZN LIGUE 1 LIVE 1 (1)
@@ -7178,13 +7228,17 @@ http://vavoo.net/live2/play3/1760807405.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",DAZN LIGUE 1 LIVE 5 (1)
 http://vavoo.net/live2/play3/601261176.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",DAZN LIGUE 1 LIVE 5 (1)
-http://vavoo.net/live2/play3/3444063019.m3u8
+http://vavoo.net/live2/play3/2757347699.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",DAZN LIGUE 1 LIVE 7 (1)
 http://vavoo.net/live2/play3/220245246.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",DAZN LIGUE 1 LIVE 7 (1)
 http://vavoo.net/live2/play3/2406300758.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",DAZN LIGUE 1 LIVE 7 (1)
 http://vavoo.net/live2/play3/3866938894.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",DAZN LIGUE 1 LIVE 8 (1)
+http://vavoo.net/live2/play3/3533267759.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",DAZN LIGUE 1 LIVE 8 (1)
+http://vavoo.net/live2/play3/1447898874.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",DAZN LIGUE 1 LIVE 8 (1)
 http://vavoo.net/live2/play3/1063050402.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",DAZN LIGUE 1 LIVE 9 (1)
@@ -7279,8 +7333,6 @@ http://vavoo.net/live2/play3/584773960.m3u8
 http://vavoo.net/live2/play3/2551109620.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",EURONEWS (7)
 http://vavoo.net/live2/play3/1136778023.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",EURONEWS (7)
-http://vavoo.net/live2/play3/1669960201.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",EUROSPORT 1 (1)
 http://vavoo.net/live2/play3/2935192752.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",EUROSPORT 1 (1)
@@ -7301,6 +7353,8 @@ http://vavoo.net/live2/play3/4164903774.m3u8
 http://vavoo.net/live2/play3/597408884.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",EUROSPORT 360 4 (7)
 http://vavoo.net/live2/play3/2271979952.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",EUROSPORT 360 5 (7)
+http://vavoo.net/live2/play3/3121315840.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",EUROSPORT 360 6 (7)
 http://vavoo.net/live2/play3/4255906512.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",EUROSPORT 360 7 (7)
@@ -7327,10 +7381,6 @@ http://vavoo.net/live2/play3/1059112849.m3u8
 http://vavoo.net/live2/play3/4257492120.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",FILMRISE Z NATION (6)
 http://vavoo.net/live2/play3/1270042615.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",FOOT+ (1)
-http://vavoo.net/live2/play3/3299673666.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",FOOT+ (6)
-http://vavoo.net/live2/play3/1975426357.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",FOOT+ (7)
 http://vavoo.net/live2/play3/180860151.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",FRANCE 2 (1)
@@ -7467,8 +7517,6 @@ http://vavoo.net/live2/play3/2811871158.m3u8
 http://vavoo.net/live2/play3/3921402326.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",L EQUIPE LIVE 1 (1)
 http://vavoo.net/live2/play3/2833261221.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",L EQUIPE LIVE 2 (1)
-http://vavoo.net/live2/play3/4013971573.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",LA CHAINE METEO (6)
 http://vavoo.net/live2/play3/113813193.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",LA CHAINE METEO (7)
@@ -7489,8 +7537,6 @@ http://vavoo.net/live2/play3/1626744356.m3u8
 http://vavoo.net/live2/play3/2019563148.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",LCN (6)
 http://vavoo.net/live2/play3/2200752492.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",LCP (7)
-http://vavoo.net/live2/play3/218551255.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",LCP (7)
 http://vavoo.net/live2/play3/462699660.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",LCP ASSEMBLEE NATIONALE (6)
@@ -7563,8 +7609,6 @@ http://vavoo.net/live2/play3/2481682325.m3u8
 http://vavoo.net/live2/play3/1660657672.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",MCM (7)
 http://vavoo.net/live2/play3/855739216.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",MCM (7)
-http://vavoo.net/live2/play3/334000968.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",MCM POP (6)
 http://vavoo.net/live2/play3/869688085.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",MCM TOP (1)
@@ -7631,34 +7675,40 @@ http://vavoo.net/live2/play3/1996102105.m3u8
 http://vavoo.net/live2/play3/2301201739.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",MULTISPORT 2 (7)
 http://vavoo.net/live2/play3/1070202514.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",MULTISPORT 4 (7)
+http://vavoo.net/live2/play3/2961771314.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",MULTISPORTS 1 (1)
 http://vavoo.net/live2/play3/313647386.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",MULTISPORTS 1 (6)
 http://vavoo.net/live2/play3/2244945267.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",MULTISPORTS 1 (7)
+http://vavoo.net/live2/play3/3870314171.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",MULTISPORTS 2 (1)
 http://vavoo.net/live2/play3/2621368057.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",MULTISPORTS 2 (6)
 http://vavoo.net/live2/play3/3262078883.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",MULTISPORTS 2 (7)
 http://vavoo.net/live2/play3/1748978008.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",MULTISPORTS 3 (6)
-http://vavoo.net/live2/play3/4279203347.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",MULTISPORTS 3 (7)
 http://vavoo.net/live2/play3/2761247174.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",MULTISPORTS 4 (1)
 http://vavoo.net/live2/play3/1515319166.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",MULTISPORTS 4 (7)
-http://vavoo.net/live2/play3/2924495071.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",MULTISPORTS 4 (6)
+http://vavoo.net/live2/play3/1294969347.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",MULTISPORTS 5 (1)
 http://vavoo.net/live2/play3/2533093344.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",MULTISPORTS 6 (7)
-http://vavoo.net/live2/play3/3967109026.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",MULTISPORTS 5 (7)
+http://vavoo.net/live2/play3/1660567617.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",MULTISPORTS 6 (6)
+http://vavoo.net/live2/play3/938473827.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",MUSEUM (6)
 http://vavoo.net/live2/play3/2736388639.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",MY CUISINE (1)
 http://vavoo.net/live2/play3/2550219127.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",MY CUISINE (7)
 http://vavoo.net/live2/play3/3538839176.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",MYZEN TV (6)
+http://vavoo.net/live2/play3/2233165627.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",NAT GEO (6)
 http://vavoo.net/live2/play3/1341169782.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",NAT GEO (7)
@@ -7723,8 +7773,6 @@ http://vavoo.net/live2/play3/3248193038.m3u8
 http://vavoo.net/live2/play3/215687074.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",NOVELAS TV (6)
 http://vavoo.net/live2/play3/1626033852.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",NRJ 12 (1)
-http://vavoo.net/live2/play3/4195100803.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",NRJ 12 (6)
 http://vavoo.net/live2/play3/2127716293.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",NRJ 12 (7)
@@ -7809,8 +7857,6 @@ http://vavoo.net/live2/play3/2407966305.m3u8
 http://vavoo.net/live2/play3/2624088632.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",PARAMOUNT CHANNEL (7)
 http://vavoo.net/live2/play3/2088038276.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",PARAMOUNT CHANNEL (7)
-http://vavoo.net/live2/play3/4154938214.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",PARAMOUNT DECALE (1)
 http://vavoo.net/live2/play3/4058770479.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",PARAMOUNT DECALE FR (7)
@@ -7901,8 +7947,8 @@ http://vavoo.net/live2/play3/3979463967.m3u8
 http://vavoo.net/live2/play3/2216583438.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",RAKUTEN TV FILMS THRILLER (7)
 http://vavoo.net/live2/play3/598003111.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",RAKUTEN TV SÉRIES CRIME (6)
-http://vavoo.net/live2/play3/1154961148.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",RAKUTEN TV TOP FILMS FRANCE (6)
+http://vavoo.net/live2/play3/1161344402.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",RDS CA (7)
 http://vavoo.net/live2/play3/1782224974.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",RFM TV (1)
@@ -7941,8 +7987,8 @@ http://vavoo.net/live2/play3/1751151029.m3u8
 http://vavoo.net/live2/play3/2856261938.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",RMC SPORT 10 [LIVE DURING EVENTS ONLY] (7)
 http://vavoo.net/live2/play3/2195294466.m3u8
-#EXTINF:-1 tvg-id="" group-title="France",RMC SPORT 13 (7)
-http://vavoo.net/live2/play3/796086260.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",RMC SPORT 11 [LIVE DURING EVENTS ONLY] (7)
+http://vavoo.net/live2/play3/2352898515.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",RMC SPORT 14 (7)
 http://vavoo.net/live2/play3/2639500260.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",RMC SPORT 17 (7)
@@ -8017,6 +8063,8 @@ http://vavoo.net/live2/play3/4255444691.m3u8
 http://vavoo.net/live2/play3/823062093.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",RMC SPORT LIVE 16 (1)
 http://vavoo.net/live2/play3/3212962222.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",RMC SPORT LIVE 5 (1)
+http://vavoo.net/live2/play3/3452571558.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",RMC SPORT LIVE 5 (BACKUP) (1)
 http://vavoo.net/live2/play3/4171564526.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",RMC SPORT LIVE 6 (1)
@@ -8195,6 +8243,8 @@ http://vavoo.net/live2/play3/1149078876.m3u8
 http://vavoo.net/live2/play3/354095306.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",TMC +1 (6)
 http://vavoo.net/live2/play3/3347415874.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",TOONAMI (1)
+http://vavoo.net/live2/play3/593664712.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",TOONAMI (6)
 http://vavoo.net/live2/play3/4132905048.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",TOONAMI (7)
@@ -8253,6 +8303,8 @@ http://vavoo.net/live2/play3/3408455707.m3u8
 http://vavoo.net/live2/play3/873609146.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",TV5 MONDE EUROPE (6)
 http://vavoo.net/live2/play3/352158785.m3u8
+#EXTINF:-1 tvg-id="" group-title="France",TV5 MONDE FRANCE BELGIQUE SUISSE MONACO (6)
+http://vavoo.net/live2/play3/876332684.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",TV5 MONDE INFO (6)
 http://vavoo.net/live2/play3/4009479002.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",TV5 MONDE INFO (7)
@@ -8335,20 +8387,20 @@ http://vavoo.net/live2/play3/513505832.m3u8
 http://vavoo.net/live2/play3/691060770.m3u8
 #EXTINF:-1 tvg-id="" group-title="France",ZYLO SCREAMIN (6)
 http://vavoo.net/live2/play3/3487871680.m3u8
-#EXTINF:-1 tvg-id="" group-title="France Sport",DAZN EVENT 13 (7)
-http://vavoo.net/live2/play3/2808858078.m3u8
 #EXTINF:-1 tvg-id="" group-title="France Sport",DAZN EVENT 14 (7)
 http://vavoo.net/live2/play3/357243342.m3u8
 #EXTINF:-1 tvg-id="" group-title="France Sport",DAZN EVENT 15 (7)
 http://vavoo.net/live2/play3/673919102.m3u8
 #EXTINF:-1 tvg-id="" group-title="France Sport",DAZN EVENT 16 (7)
 http://vavoo.net/live2/play3/1871399598.m3u8
+#EXTINF:-1 tvg-id="" group-title="France Sport",DAZN EVENT 17 (7)
+http://vavoo.net/live2/play3/1391158046.m3u8
 #EXTINF:-1 tvg-id="" group-title="France Sport",DAZN EVENT 18 (7)
 http://vavoo.net/live2/play3/3501978831.m3u8
-#EXTINF:-1 tvg-id="" group-title="France Sport",DAZN EVENT 19 (7)
-http://vavoo.net/live2/play3/3990609279.m3u8
 #EXTINF:-1 tvg-id="" group-title="France Sport",DAZN EVENT 2 (7)
 http://vavoo.net/live2/play3/1069756175.m3u8
+#EXTINF:-1 tvg-id="" group-title="France Sport",DAZN EVENT 20 (7)
+http://vavoo.net/live2/play3/1717554592.m3u8
 #EXTINF:-1 tvg-id="" group-title="France Sport",DAZN EVENT 3 (7)
 http://vavoo.net/live2/play3/44238527.m3u8
 #EXTINF:-1 tvg-id="" group-title="France Sport",DAZN EVENT 4 (7)
@@ -8365,8 +8417,8 @@ http://vavoo.net/live2/play3/1970485166.m3u8
 http://vavoo.net/live2/play3/1209212446.m3u8
 #EXTINF:-1 tvg-id="" group-title="France Sport",INFO SPORT (7)
 http://vavoo.net/live2/play3/2520651022.m3u8
-#EXTINF:-1 tvg-id="" group-title="France Sport",LEQUIPE 21 (7)
-http://vavoo.net/live2/play3/2523971284.m3u8
+#EXTINF:-1 tvg-id="" group-title="France Sport",LIGUE 1 (7)
+http://vavoo.net/live2/play3/1433004265.m3u8
 #EXTINF:-1 tvg-id="" group-title="France Sport",LIGUE 10 (7)
 http://vavoo.net/live2/play3/3249840157.m3u8
 #EXTINF:-1 tvg-id="" group-title="France Sport",LIGUE 11 (7)
@@ -8379,14 +8431,14 @@ http://vavoo.net/live2/play3/1826935852.m3u8
 http://vavoo.net/live2/play3/2074067055.m3u8
 #EXTINF:-1 tvg-id="" group-title="France Sport",LIGUE 4 (7)
 http://vavoo.net/live2/play3/536784294.m3u8
-#EXTINF:-1 tvg-id="" group-title="France Sport",LIGUE 5 (7)
-http://vavoo.net/live2/play3/142981605.m3u8
 #EXTINF:-1 tvg-id="" group-title="France Sport",LIGUE 6 (7)
 http://vavoo.net/live2/play3/822641952.m3u8
 #EXTINF:-1 tvg-id="" group-title="France Sport",LIGUE 7 (7)
 http://vavoo.net/live2/play3/645108067.m3u8
 #EXTINF:-1 tvg-id="" group-title="France Sport",LIGUE 8 (7)
 http://vavoo.net/live2/play3/4190789298.m3u8
+#EXTINF:-1 tvg-id="" group-title="France Sport",LIGUE 9 (7)
+http://vavoo.net/live2/play3/4004596465.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",101 TV (6)
 http://vavoo.net/live2/play3/3042734297.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",13 REALITIES (6)
@@ -8503,8 +8555,6 @@ http://vavoo.net/live2/play3/2766909423.m3u8
 http://vavoo.net/live2/play3/940352071.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",CANAL 4 (6)
 http://vavoo.net/live2/play3/3790097768.m3u8
-#EXTINF:-1 tvg-id="" group-title="Spain",CANAL 4 MANCHA CENTRO (6)
-http://vavoo.net/live2/play3/2071559748.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",CANAL 45 TV (6)
 http://vavoo.net/live2/play3/2197204081.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",CANAL 56 (6)
@@ -8627,6 +8677,8 @@ http://vavoo.net/live2/play3/1934981639.m3u8
 http://vavoo.net/live2/play3/4255133325.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",EBS+ (6)
 http://vavoo.net/live2/play3/3118150655.m3u8
+#EXTINF:-1 tvg-id="" group-title="Spain",EL PINGUINO TV (6)
+http://vavoo.net/live2/play3/1710359793.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",EL TORO TV (6)
 http://vavoo.net/live2/play3/1390269076.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",EMPORDA TV (6)
@@ -8639,8 +8691,6 @@ http://vavoo.net/live2/play3/3282640293.m3u8
 http://vavoo.net/live2/play3/1383981291.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",ESPN 2 (6)
 http://vavoo.net/live2/play3/349823389.m3u8
-#EXTINF:-1 tvg-id="" group-title="Spain",ESPN 3 (6)
-http://vavoo.net/live2/play3/700041261.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",ESPN DEPORTES (6)
 http://vavoo.net/live2/play3/2648419344.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",ESPORT 3 (6)
@@ -8733,8 +8783,6 @@ http://vavoo.net/live2/play3/1198249236.m3u8
 http://vavoo.net/live2/play3/1995273516.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",LIGA TV BAR 3 (1)
 http://vavoo.net/live2/play3/4050371970.m3u8
-#EXTINF:-1 tvg-id="" group-title="Spain",LIGA TV BAR 4 (1)
-http://vavoo.net/live2/play3/4222536859.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",LOGOS TV (6)
 http://vavoo.net/live2/play3/44475216.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",LOGOS TV KIDS (6)
@@ -8799,8 +8847,6 @@ http://vavoo.net/live2/play3/1969674121.m3u8
 http://vavoo.net/live2/play3/851881305.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",MOVISTAR LA LIGA 3 (1)
 http://vavoo.net/live2/play3/262571241.m3u8
-#EXTINF:-1 tvg-id="" group-title="Spain",MOVISTAR LIGA DE CAMPEONES 1 (ONLY EVENT) (1)
-http://vavoo.net/live2/play3/1079960250.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",MOVISTAR LIGA DE CAMPEONES 2 (ONLY EVENT) (1)
 http://vavoo.net/live2/play3/994074713.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",MOVISTAR LIGA DE CAMPEONES 3 (ONLY EVENT) (1)
@@ -8841,6 +8887,8 @@ http://vavoo.net/live2/play3/2356963873.m3u8
 http://vavoo.net/live2/play3/103395382.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",ODISSEIA (6)
 http://vavoo.net/live2/play3/3055701671.m3u8
+#EXTINF:-1 tvg-id="" group-title="Spain",OIZMENDI TELEBISTA (6)
+http://vavoo.net/live2/play3/619735660.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",ONDA 15 TV (6)
 http://vavoo.net/live2/play3/1825697150.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",ONDA ALGECIRAS TV (6)
@@ -9003,6 +9051,8 @@ http://vavoo.net/live2/play3/450666896.m3u8
 http://vavoo.net/live2/play3/4186327971.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",VAMOS BAR 1 (1)
 http://vavoo.net/live2/play3/2276951612.m3u8
+#EXTINF:-1 tvg-id="" group-title="Spain",VAMOS BAR 2 (1)
+http://vavoo.net/live2/play3/154698207.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",VIAJAR (1)
 http://vavoo.net/live2/play3/296276062.m3u8
 #EXTINF:-1 tvg-id="" group-title="Spain",VIAJAR (6)
@@ -9073,6 +9123,8 @@ http://vavoo.net/live2/play3/430570853.m3u8
 http://vavoo.net/live2/play3/3267376899.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",AURORA ARTE (7)
 http://vavoo.net/live2/play3/3234095135.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",AVENGERS GRIMM CHANNEL (6)
+http://vavoo.net/live2/play3/1506307932.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",BABY TV (7)
 http://vavoo.net/live2/play3/2265727942.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",BBC SERIES (6)
@@ -9083,8 +9135,8 @@ http://vavoo.net/live2/play3/2330946937.m3u8
 http://vavoo.net/live2/play3/1585005860.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",BELLLA & MONELLA TV (6)
 http://vavoo.net/live2/play3/161144675.m3u8
-#EXTINF:-1 tvg-id="" group-title="Italy",BIANCONERA JUVENTUS TV (7)
-http://vavoo.net/live2/play3/829225574.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",BLAZE (6)
+http://vavoo.net/live2/play3/2532635659.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",BLOOMBERG TV (6)
 http://vavoo.net/live2/play3/3911047486.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",BLOOMBERG TV (7)
@@ -9099,6 +9151,10 @@ http://vavoo.net/live2/play3/3022771961.m3u8
 http://vavoo.net/live2/play3/3841982646.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",BOOMERANG (6)
 http://vavoo.net/live2/play3/2705627802.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",BYOBLU (6)
+http://vavoo.net/live2/play3/2826111812.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",BYOBLU (7)
+http://vavoo.net/live2/play3/3607765638.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",CACCIA (6)
 http://vavoo.net/live2/play3/1692155417.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",CACCIA E PESCA (6)
@@ -9149,6 +9205,8 @@ http://vavoo.net/live2/play3/1987220436.m3u8
 http://vavoo.net/live2/play3/1907000512.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",CARTOONITO (BACKUP) (7)
 http://vavoo.net/live2/play3/2178717282.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",CASA ITALIA 53 (6)
+http://vavoo.net/live2/play3/3041825455.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",CG ENTERTAINMENT (7)
 http://vavoo.net/live2/play3/3881151331.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",CG GRANDI FILM (6)
@@ -9205,10 +9263,10 @@ http://vavoo.net/live2/play3/97773955.m3u8
 http://vavoo.net/live2/play3/1574591400.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",DISCOVERY NOVE (BACKUP) (7)
 http://vavoo.net/live2/play3/626836488.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",DISCOVERY SCIENCE (6)
+http://vavoo.net/live2/play3/528430841.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",DISCOVERY SCIENCE (7)
 http://vavoo.net/live2/play3/3088028964.m3u8
-#EXTINF:-1 tvg-id="" group-title="Italy",DISNEY+ FILM (6)
-http://vavoo.net/live2/play3/1264775727.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",DMAX (6)
 http://vavoo.net/live2/play3/3008151733.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",DMAX (7)
@@ -9283,8 +9341,14 @@ http://vavoo.net/live2/play3/2373121667.m3u8
 http://vavoo.net/live2/play3/2373936189.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",GIALLO (7)
 http://vavoo.net/live2/play3/4060499455.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",GIOVANNI PAOLO (7)
+http://vavoo.net/live2/play3/2470759321.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",GLOBUS TELEVISION (6)
 http://vavoo.net/live2/play3/2116902817.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",GOLD TV (6)
+http://vavoo.net/live2/play3/2854396316.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",GRANDE FRATELLO (6)
+http://vavoo.net/live2/play3/1300189057.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",GRANDUCATO (6)
 http://vavoo.net/live2/play3/942153014.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",HGTV (6)
@@ -9299,6 +9363,8 @@ http://vavoo.net/live2/play3/2134724757.m3u8
 http://vavoo.net/live2/play3/2488017405.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",ICARO TV (7)
 http://vavoo.net/live2/play3/2392139008.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",IMAS TV (6)
+http://vavoo.net/live2/play3/2073068994.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",INTER TV (6)
 http://vavoo.net/live2/play3/2973773076.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",IRIS (6)
@@ -9367,6 +9433,8 @@ http://vavoo.net/live2/play3/273293889.m3u8
 http://vavoo.net/live2/play3/3344963942.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",M2O (6)
 http://vavoo.net/live2/play3/215827632.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",M2O (7)
+http://vavoo.net/live2/play3/1189750614.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",M2O TV (7)
 http://vavoo.net/live2/play3/1278984600.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",MARIA+VISION (6)
@@ -9413,8 +9481,8 @@ http://vavoo.net/live2/play3/3039389215.m3u8
 http://vavoo.net/live2/play3/3073192195.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",NOVE (6)
 http://vavoo.net/live2/play3/867216452.m3u8
-#EXTINF:-1 tvg-id="" group-title="Italy",OL3 RADIO (6)
-http://vavoo.net/live2/play3/68102734.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",ONDA NOVARA TV (6)
+http://vavoo.net/live2/play3/3134124967.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",ONDA NOVARA TV (7)
 http://vavoo.net/live2/play3/2032058058.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",ONDA TV (6)
@@ -9433,6 +9501,8 @@ http://vavoo.net/live2/play3/355981260.m3u8
 http://vavoo.net/live2/play3/1727695336.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",PEER TV ALTO ADIGE (6)
 http://vavoo.net/live2/play3/1789522005.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",PEOPLE ARE AWESOME (6)
+http://vavoo.net/live2/play3/1087345241.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",PESCA (6)
 http://vavoo.net/live2/play3/714472867.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",PESCA E CACCIA (7)
@@ -9545,12 +9615,20 @@ http://vavoo.net/live2/play3/57338653.m3u8
 http://vavoo.net/live2/play3/1785501924.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",RAI YOYO (7)
 http://vavoo.net/live2/play3/1890950169.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",RAKUTEN ACTION MOVIES (7)
+http://vavoo.net/live2/play3/3064811192.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",RAKUTEN TV ACTION MOVIES ITALY (6)
 http://vavoo.net/live2/play3/605745046.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",RAKUTEN TV ASIAN CINEMA ITALY (6)
+http://vavoo.net/live2/play3/3214597554.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",RAKUTEN TV DRAMA MOVIES ITALY (6)
 http://vavoo.net/live2/play3/3709565277.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",RAKUTEN TV FAMILY MOVIES ITALY (6)
+http://vavoo.net/live2/play3/3789878889.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",RAKUTEN TV ROMANCE MOVIES ITALY (6)
 http://vavoo.net/live2/play3/3147240888.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",RAKUTEN TV SCI-FI ITALY (6)
+http://vavoo.net/live2/play3/93275560.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",RAKUTEN TV TOP MOVIES ITALY (6)
 http://vavoo.net/live2/play3/2181370916.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",RDS SOCIAL (7)
@@ -9563,6 +9641,8 @@ http://vavoo.net/live2/play3/1574975196.m3u8
 http://vavoo.net/live2/play3/2251241999.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",REGGIO TV (6)
 http://vavoo.net/live2/play3/2165549789.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",REI TV (6)
+http://vavoo.net/live2/play3/3075118500.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",RETE 4 (6)
 http://vavoo.net/live2/play3/4198218214.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",RETE 4 (7)
@@ -9791,10 +9871,14 @@ http://vavoo.net/live2/play3/2881739927.m3u8
 http://vavoo.net/live2/play3/830949486.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",SPORTITALIA PLUS (6)
 http://vavoo.net/live2/play3/3342849313.m3u8
-#EXTINF:-1 tvg-id="" group-title="Italy",ST EUROPE CHANNEL (6)
-http://vavoo.net/live2/play3/2356295928.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",SPORTITALIA SOLOCALCIO (6)
+http://vavoo.net/live2/play3/2198410339.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",STAR LIFE (6)
+http://vavoo.net/live2/play3/3946128844.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",STEREO 5 TV (6)
 http://vavoo.net/live2/play3/88205050.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",STEREO 5 TV (7)
+http://vavoo.net/live2/play3/122008038.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",SUPER TENNIS (6)
 http://vavoo.net/live2/play3/3213195143.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",SUPER TENNIS (7)
@@ -9825,6 +9909,8 @@ http://vavoo.net/live2/play3/2521825076.m3u8
 http://vavoo.net/live2/play3/3551882344.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",TELE LIGURIA SUD (6)
 http://vavoo.net/live2/play3/874797181.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",TELE MANTOVA (7)
+http://vavoo.net/live2/play3/4123851852.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",TELE MIA (7)
 http://vavoo.net/live2/play3/1206543036.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",TELE PAVIA (7)
@@ -9835,6 +9921,8 @@ http://vavoo.net/live2/play3/2588652431.m3u8
 http://vavoo.net/live2/play3/2314613216.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",TELE TUBBIES (7)
 http://vavoo.net/live2/play3/2925555141.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",TELE TUSCIASABINA 2000 (6)
+http://vavoo.net/live2/play3/545707096.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",TELE VISA (7)
 http://vavoo.net/live2/play3/2670870857.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",TELEARENA (6)
@@ -9847,8 +9935,6 @@ http://vavoo.net/live2/play3/1362891370.m3u8
 http://vavoo.net/live2/play3/3696520354.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",TELEBOARIO (6)
 http://vavoo.net/live2/play3/3383364202.m3u8
-#EXTINF:-1 tvg-id="" group-title="Italy",TELECITTA (6)
-http://vavoo.net/live2/play3/2676235978.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",TELECOLOR (6)
 http://vavoo.net/live2/play3/1133239022.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",TELEFOGGIA (6)
@@ -9901,6 +9987,8 @@ http://vavoo.net/live2/play3/269503091.m3u8
 http://vavoo.net/live2/play3/3420407456.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",TRG MEDIA (6)
 http://vavoo.net/live2/play3/3020951967.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",TRSPORT (6)
+http://vavoo.net/live2/play3/361314062.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",TV 2000 (6)
 http://vavoo.net/live2/play3/1949044924.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",TV 8 (6)
@@ -9941,8 +10029,8 @@ http://vavoo.net/live2/play3/979345080.m3u8
 http://vavoo.net/live2/play3/2070070755.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",VIDEO NOVARA (6)
 http://vavoo.net/live2/play3/2791781421.m3u8
-#EXTINF:-1 tvg-id="" group-title="Italy",VIDEOLINA (6)
-http://vavoo.net/live2/play3/1249978054.m3u8
+#EXTINF:-1 tvg-id="" group-title="Italy",VIDEOSTAR TV (6)
+http://vavoo.net/live2/play3/2499488584.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",VIDEOTOLENTINO (6)
 http://vavoo.net/live2/play3/2015312510.m3u8
 #EXTINF:-1 tvg-id="" group-title="Italy",YU-GI-OH! ITALY (6)
@@ -10019,8 +10107,6 @@ http://vavoo.net/live2/play3/2308264589.m3u8
 http://vavoo.net/live2/play3/194736395.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",DANCE TRIPPIN (7)
 http://vavoo.net/live2/play3/3282607272.m3u8
-#EXTINF:-1 tvg-id="" group-title="Netherlands",DAZN SOPORT 3 (7)
-http://vavoo.net/live2/play3/1371781997.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",DEN HAAG FM (6)
 http://vavoo.net/live2/play3/1268929440.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",DISCOVERY CHANNEL (7)
@@ -10073,8 +10159,6 @@ http://vavoo.net/live2/play3/74097556.m3u8
 http://vavoo.net/live2/play3/3837426329.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",EUROSPORT 2 (7)
 http://vavoo.net/live2/play3/1137367364.m3u8
-#EXTINF:-1 tvg-id="" group-title="Netherlands",EX SPORT (MATCH TIME) (7)
-http://vavoo.net/live2/play3/400131544.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",EXTREME SPORTS CHANNEL (6)
 http://vavoo.net/live2/play3/3322172799.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",FAMILY 7 (6)
@@ -10223,6 +10307,8 @@ http://vavoo.net/live2/play3/1273177850.m3u8
 http://vavoo.net/live2/play3/3646404328.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",OMROEP GELDERLAND (7)
 http://vavoo.net/live2/play3/2813172842.m3u8
+#EXTINF:-1 tvg-id="" group-title="Netherlands",OMROEP HULST TV (6)
+http://vavoo.net/live2/play3/3576709928.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",OMROEP TILBURG (6)
 http://vavoo.net/live2/play3/2832493580.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",OMROEP WEST (6)
@@ -10343,6 +10429,8 @@ http://vavoo.net/live2/play3/1965649934.m3u8
 http://vavoo.net/live2/play3/654918021.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",SALTO 2 (6)
 http://vavoo.net/live2/play3/1621703509.m3u8
+#EXTINF:-1 tvg-id="" group-title="Netherlands",SALTO BRASA MUSIC (6)
+http://vavoo.net/live2/play3/4110941162.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",SALTO MA LIVE (6)
 http://vavoo.net/live2/play3/180554669.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",SAMEN1 TV (6)
@@ -10413,6 +10501,8 @@ http://vavoo.net/live2/play3/3467554019.m3u8
 http://vavoo.net/live2/play3/2089709811.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",VIAPLAY 15 (7)
 http://vavoo.net/live2/play3/1106139459.m3u8
+#EXTINF:-1 tvg-id="" group-title="Netherlands",VIAPLAY 16 (7)
+http://vavoo.net/live2/play3/105784211.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",VIAPLAY 17 (7)
 http://vavoo.net/live2/play3/992872995.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",VIAPLAY 18 (7)
@@ -10425,8 +10515,14 @@ http://vavoo.net/live2/play3/4234734748.m3u8
 http://vavoo.net/live2/play3/261792925.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",VIAPLAY 21 (7)
 http://vavoo.net/live2/play3/855280941.m3u8
+#EXTINF:-1 tvg-id="" group-title="Netherlands",VIAPLAY 22 (7)
+http://vavoo.net/live2/play3/1968895997.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",VIAPLAY 23 (7)
 http://vavoo.net/live2/play3/1211817549.m3u8
+#EXTINF:-1 tvg-id="" group-title="Netherlands",VIAPLAY 24 (7)
+http://vavoo.net/live2/play3/4196008541.m3u8
+#EXTINF:-1 tvg-id="" group-title="Netherlands",VIAPLAY 25 (7)
+http://vavoo.net/live2/play3/3346672621.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",VIAPLAY 26 (7)
 http://vavoo.net/live2/play3/2161791293.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",VIAPLAY 27 (7)
@@ -10437,6 +10533,8 @@ http://vavoo.net/live2/play3/1072361308.m3u8
 http://vavoo.net/live2/play3/42649324.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",VIAPLAY 3 (7)
 http://vavoo.net/live2/play3/3238577452.m3u8
+#EXTINF:-1 tvg-id="" group-title="Netherlands",VIAPLAY 30 (7)
+http://vavoo.net/live2/play3/3301340984.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",VIAPLAY 4 (7)
 http://vavoo.net/live2/play3/1932007740.m3u8
 #EXTINF:-1 tvg-id="" group-title="Netherlands",VIAPLAY 5 (7)
@@ -10553,18 +10651,24 @@ http://vavoo.net/live2/play3/4022654243.m3u8
 http://vavoo.net/live2/play3/3200981611.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",5USA+1 (1)
 http://vavoo.net/live2/play3/265784057.m3u8
-#EXTINF:-1 tvg-id="" group-title="United Kingdom",92 NEWS (1)
-http://vavoo.net/live2/play3/2466243336.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",92 NEWS (7)
 http://vavoo.net/live2/play3/4175172013.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",ABSOLUTE (1)
+http://vavoo.net/live2/play3/3636946399.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",AHLEBAIT TV (1)
+http://vavoo.net/live2/play3/3331268047.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",AHLULBAYT TV (1)
 http://vavoo.net/live2/play3/3806225604.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",AL JAZEERA (1)
+http://vavoo.net/live2/play3/1505679638.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",ALIBI (1)
 http://vavoo.net/live2/play3/3736125584.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",ALIBI (7)
 http://vavoo.net/live2/play3/1396894621.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",ALJAZEERA NEWS (7)
 http://vavoo.net/live2/play3/3156684376.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",AMAZON (7)
+http://vavoo.net/live2/play3/2015813344.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",AMC (7)
 http://vavoo.net/live2/play3/3808303634.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",ANIMAL PLANET (1)
@@ -10575,6 +10679,8 @@ http://vavoo.net/live2/play3/4087117235.m3u8
 http://vavoo.net/live2/play3/2607054907.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",ARIRANG TV (7)
 http://vavoo.net/live2/play3/2225554882.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",ARISE NEWS (1)
+http://vavoo.net/live2/play3/3532839539.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",ARY DIGITAL (1)
 http://vavoo.net/live2/play3/3735119877.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",ARY DIGITAL (7)
@@ -10639,6 +10745,8 @@ http://vavoo.net/live2/play3/2407028793.m3u8
 http://vavoo.net/live2/play3/1627378305.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BBC ONE SCOTHD (1)
 http://vavoo.net/live2/play3/1126745345.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",BBC ONE W MID (1)
+http://vavoo.net/live2/play3/2463236348.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BBC ONE WAL (1)
 http://vavoo.net/live2/play3/4070424102.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BBC ONE WALES (1)
@@ -10651,8 +10759,12 @@ http://vavoo.net/live2/play3/4135398046.m3u8
 http://vavoo.net/live2/play3/1568621853.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BBC PARLIAMENT (7)
 http://vavoo.net/live2/play3/3876363641.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",BBC RB 1 (1)
+http://vavoo.net/live2/play3/1552216115.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BBC SCOTLAND (7)
 http://vavoo.net/live2/play3/857408474.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",BBC THREE (1)
+http://vavoo.net/live2/play3/589867492.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BBC TWO (1)
 http://vavoo.net/live2/play3/2105758006.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BBC TWO (7)
@@ -10665,6 +10777,8 @@ http://vavoo.net/live2/play3/2906043924.m3u8
 http://vavoo.net/live2/play3/2984367443.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BBC WORLD NEWS (7)
 http://vavoo.net/live2/play3/3736579582.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",BBCSCOTLANDHD (1)
+http://vavoo.net/live2/play3/3844047623.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BEIN SPORTS 1 (7)
 http://vavoo.net/live2/play3/1550443751.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BEIN SPORTS 1 PL (7)
@@ -10675,8 +10789,10 @@ http://vavoo.net/live2/play3/466198071.m3u8
 http://vavoo.net/live2/play3/648656775.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BEIN SPORTS ENGLISH 2 (7)
 http://vavoo.net/live2/play3/3620837545.m3u8
-#EXTINF:-1 tvg-id="" group-title="United Kingdom",BEIN SPORTS USA (7)
-http://vavoo.net/live2/play3/2404725296.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",BEIN SPORTS LA LIGA (1)
+http://vavoo.net/live2/play3/1338646069.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",BFBS RADIO (1)
+http://vavoo.net/live2/play3/2715792381.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BLACKPOOL F. (7)
 http://vavoo.net/live2/play3/1335045249.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BLAZE (1)
@@ -10689,8 +10805,12 @@ http://vavoo.net/live2/play3/1061687920.m3u8
 http://vavoo.net/live2/play3/1154799044.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BLOOMBERG NEWS (7)
 http://vavoo.net/live2/play3/719335520.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",BOLTON WANDERERS F. (7)
+http://vavoo.net/live2/play3/1989568529.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BOOMERANG (1)
 http://vavoo.net/live2/play3/2205543212.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",BOX HITS (1)
+http://vavoo.net/live2/play3/3563312584.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BOX HITS (7)
 http://vavoo.net/live2/play3/543324777.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BOX NATION (1)
@@ -10701,6 +10821,14 @@ http://vavoo.net/live2/play3/3241634213.m3u8
 http://vavoo.net/live2/play3/2449182177.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BOX NATION (BACKUP) (1)
 http://vavoo.net/live2/play3/3916244172.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",BRADFORD CITY A.F. (7)
+http://vavoo.net/live2/play3/1258560611.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",BRISTOL ROVERS F. (7)
+http://vavoo.net/live2/play3/3045444140.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",BRIT ASIA TV (1)
+http://vavoo.net/live2/play3/3191140068.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",BROMLEY FC (7)
+http://vavoo.net/live2/play3/3530651874.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BT SPORT 1 (1)
 http://vavoo.net/live2/play3/3872970879.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BT SPORT 1 (1)
@@ -10723,8 +10851,12 @@ http://vavoo.net/live2/play3/775444239.m3u8
 http://vavoo.net/live2/play3/3352660234.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",BT SPORT ESPN (1)
 http://vavoo.net/live2/play3/408026803.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",BURTON ALBION F. (7)
+http://vavoo.net/live2/play3/3126909136.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",C4 L (1)
 http://vavoo.net/live2/play3/3373040735.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CARDIFF CITY F. (7)
+http://vavoo.net/live2/play3/721072086.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",CARTOON NETWORK (1)
 http://vavoo.net/live2/play3/1493324324.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",CARTOON NETWORK (1)
@@ -10759,14 +10891,28 @@ http://vavoo.net/live2/play3/53141148.m3u8
 http://vavoo.net/live2/play3/3405837852.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",CHALLENGE (7)
 http://vavoo.net/live2/play3/359083731.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CHAMPS COVENTRY CITY (7)
+http://vavoo.net/live2/play3/343761723.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CHAMPS DERBY COUNTY (7)
+http://vavoo.net/live2/play3/1098865295.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",CHAMPS HULL CITY (7)
 http://vavoo.net/live2/play3/2252293417.m3u8
-#EXTINF:-1 tvg-id="" group-title="United Kingdom",CHAMPS LEICESTER CITY F. (7)
-http://vavoo.net/live2/play3/3600358171.m3u8
-#EXTINF:-1 tvg-id="" group-title="United Kingdom",CHAMPS SHEFFIELD WEDNESDAY F. (7)
-http://vavoo.net/live2/play3/1530596357.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CHAMPS MIDDLESBROUGH F. (7)
+http://vavoo.net/live2/play3/3922644890.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CHAMPS NORWICH CITY (7)
+http://vavoo.net/live2/play3/3129746969.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CHAMPS OXFORD UNITED F. (7)
+http://vavoo.net/live2/play3/3744141080.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CHAMPS QUEENS PARK RANGERS F. (7)
+http://vavoo.net/live2/play3/1185663501.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CHAMPS SHEFFIELD UNITED F. (7)
+http://vavoo.net/live2/play3/1033106555.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CHAMPS SOUTHAMPTON F. (7)
+http://vavoo.net/live2/play3/3207240559.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",CHAMPS STOKE CITY (7)
 http://vavoo.net/live2/play3/4077336625.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CHAMPS WATFORD F. (7)
+http://vavoo.net/live2/play3/878253651.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",CHAMPS WREXHAM A.F. (7)
 http://vavoo.net/live2/play3/3305278953.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",CHANNEL 4 (1)
@@ -10783,10 +10929,18 @@ http://vavoo.net/live2/play3/2680290176.m3u8
 http://vavoo.net/live2/play3/1155012716.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",CHANNEL 5+1 (1)
 http://vavoo.net/live2/play3/3712690070.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CHANNEL 7 (1)
+http://vavoo.net/live2/play3/3454665449.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",CHANNELS 24 (1)
 http://vavoo.net/live2/play3/642506415.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CHELTENHAM TOWN F. (7)
+http://vavoo.net/live2/play3/4199843158.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CHESTERFIELD F. (7)
+http://vavoo.net/live2/play3/731975744.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",CHSTV (1)
 http://vavoo.net/live2/play3/2157823161.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CINEEDGE MOVIES (7)
+http://vavoo.net/live2/play3/1567425039.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",CITV KIDS (1)
 http://vavoo.net/live2/play3/2438143089.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",CLUBLAND TV (1)
@@ -10797,12 +10951,20 @@ http://vavoo.net/live2/play3/624682025.m3u8
 http://vavoo.net/live2/play3/1962567354.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",CNN (7)
 http://vavoo.net/live2/play3/191216932.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",COLCHESTER UNITED F. (7)
+http://vavoo.net/live2/play3/3726049440.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",COLORS (7)
 http://vavoo.net/live2/play3/3690906261.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",COLORS EUROPE (7)
 http://vavoo.net/live2/play3/3076266170.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",COURT TV (7)
 http://vavoo.net/live2/play3/1840706759.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CRAFT EXTRA (1)
+http://vavoo.net/live2/play3/1065165581.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CRAWLEY TOWN F. (7)
+http://vavoo.net/live2/play3/2800847038.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",CREWE ALEXANDRA F. (7)
+http://vavoo.net/live2/play3/2604768975.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",CRIME+ INVESTIGATION (7)
 http://vavoo.net/live2/play3/2787703446.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",CRIME+INV (1)
@@ -10815,6 +10977,8 @@ http://vavoo.net/live2/play3/3907847371.m3u8
 http://vavoo.net/live2/play3/3707933162.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",DAVE JA VU (7)
 http://vavoo.net/live2/play3/1598467680.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",DEEN TV (1)
+http://vavoo.net/live2/play3/852637802.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",DESI RADIO (1)
 http://vavoo.net/live2/play3/1060350297.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",DISCOVERY CHANNEL (1)
@@ -10885,12 +11049,16 @@ http://vavoo.net/live2/play3/974384046.m3u8
 http://vavoo.net/live2/play3/3030295351.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",DWAYNE JOHNSON E (7)
 http://vavoo.net/live2/play3/2937618856.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",E4+1 (1)
+http://vavoo.net/live2/play3/1692817765.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",EDEN (7)
 http://vavoo.net/live2/play3/2230151894.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",EDGESPORT (1)
 http://vavoo.net/live2/play3/3088351394.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",EIR SPORT 1 (1)
 http://vavoo.net/live2/play3/2651568586.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",EIR SPORT 1 (7)
+http://vavoo.net/live2/play3/3241364735.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",EIR SPORT 1 (BACKUP) (1)
 http://vavoo.net/live2/play3/2988131864.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",EIR SPORT 2 (1)
@@ -10905,20 +11073,24 @@ http://vavoo.net/live2/play3/850366022.m3u8
 http://vavoo.net/live2/play3/1529193845.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",EPL 01 (7)
 http://vavoo.net/live2/play3/2125039874.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",EPL 02 15:00 BURNLEY VS NOTTINGHAM FOREST (7)
+http://vavoo.net/live2/play3/84610738.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",EPL 03 15:00 WEST HAM UNITED VS CRYSTAL PALACE (7)
 http://vavoo.net/live2/play3/851393698.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",EPL 04 (7)
+http://vavoo.net/live2/play3/3058239090.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",EPL 05 (7)
 http://vavoo.net/live2/play3/2334732226.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",EPL 06 17:30 MANCHESTER UNITED VS CHELSEA (7)
 http://vavoo.net/live2/play3/174271140.m3u8
-#EXTINF:-1 tvg-id="" group-title="United Kingdom",EPL 07 20:00 FULHAM VS BRENTFORD (7)
-http://vavoo.net/live2/play3/3899631659.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",EPL 08 (7)
 http://vavoo.net/live2/play3/1941564275.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",EPL 09 (7)
 http://vavoo.net/live2/play3/1322894019.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",EPL 10 (7)
 http://vavoo.net/live2/play3/2291495703.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",EPL 11 (7)
+http://vavoo.net/live2/play3/3052755623.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",EPL 12 (7)
 http://vavoo.net/live2/play3/4065665143.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",ETV1 (1)
@@ -10943,6 +11115,8 @@ http://vavoo.net/live2/play3/765710651.m3u8
 http://vavoo.net/live2/play3/2417125399.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",EWTN CATHOLIC (1)
 http://vavoo.net/live2/play3/547972405.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",EXETER CITY F. (7)
+http://vavoo.net/live2/play3/556602175.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",FANTASTIC BEATS (7)
 http://vavoo.net/live2/play3/2886519763.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",FARGO FINSIHED (7)
@@ -10985,6 +11159,8 @@ http://vavoo.net/live2/play3/2730618304.m3u8
 http://vavoo.net/live2/play3/4149663881.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",GEO NEWS (1)
 http://vavoo.net/live2/play3/3964039568.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",GILLINGHAM F. (7)
+http://vavoo.net/live2/play3/1126064331.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",GODFATHER OF HARLEM (7)
 http://vavoo.net/live2/play3/2565393489.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",GODZILLA (7)
@@ -11005,6 +11181,8 @@ http://vavoo.net/live2/play3/3584906644.m3u8
 http://vavoo.net/live2/play3/625667348.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",GREEK (7)
 http://vavoo.net/live2/play3/3909925026.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",GRIMSBY TOWN F. (7)
+http://vavoo.net/live2/play3/2913295050.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",HARRISON FORD (7)
 http://vavoo.net/live2/play3/6455430.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",HELLRAISER (7)
@@ -11019,8 +11197,6 @@ http://vavoo.net/live2/play3/652887423.m3u8
 http://vavoo.net/live2/play3/3990894854.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",HIGH STREET TV 2 (1)
 http://vavoo.net/live2/play3/465385516.m3u8
-#EXTINF:-1 tvg-id="" group-title="United Kingdom",HIGH STREET TV 3 (1)
-http://vavoo.net/live2/play3/652022172.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",HIGH STREET TV 3 (7)
 http://vavoo.net/live2/play3/3698698224.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",HIGH STREET TV 4 (1)
@@ -11031,6 +11207,8 @@ http://vavoo.net/live2/play3/2880220392.m3u8
 http://vavoo.net/live2/play3/937405488.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",HISTORY UK (1)
 http://vavoo.net/live2/play3/2613146102.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",HOBBY MAKER (7)
+http://vavoo.net/live2/play3/1787337993.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",HORIZON SPORTS (1)
 http://vavoo.net/live2/play3/558674793.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",HORROR CH+1 (1)
@@ -11085,8 +11263,6 @@ http://vavoo.net/live2/play3/1712754518.m3u8
 http://vavoo.net/live2/play3/1008690180.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",ION TV (1)
 http://vavoo.net/live2/play3/3243593954.m3u8
-#EXTINF:-1 tvg-id="" group-title="United Kingdom",ION TV (7)
-http://vavoo.net/live2/play3/3988653376.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",IQRA BANGLA (1)
 http://vavoo.net/live2/play3/1249714559.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",IQRA TV (1)
@@ -11177,8 +11353,8 @@ http://vavoo.net/live2/play3/2041559703.m3u8
 http://vavoo.net/live2/play3/2806288226.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",LEGEND (7)
 http://vavoo.net/live2/play3/3759528428.m3u8
-#EXTINF:-1 tvg-id="" group-title="United Kingdom",LEGEND XTRA (7)
-http://vavoo.net/live2/play3/1651012234.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",LINCOLN CITY F. (7)
+http://vavoo.net/live2/play3/1973360352.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",LIVE 360 (1)
 http://vavoo.net/live2/play3/224571242.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",LIVERPOOL FC (1)
@@ -11193,10 +11369,14 @@ http://vavoo.net/live2/play3/3275218555.m3u8
 http://vavoo.net/live2/play3/3553211754.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",MANS VS BE (7)
 http://vavoo.net/live2/play3/831165590.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",MANSFIELD TOWN F. (7)
+http://vavoo.net/live2/play3/957325379.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",MARILYN MONRO (7)
 http://vavoo.net/live2/play3/1195023495.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",MATV NATIONAL (1)
 http://vavoo.net/live2/play3/1454132915.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",MIRAMAX MOVIES (7)
+http://vavoo.net/live2/play3/2306714772.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",MORGAN FREEMAN (7)
 http://vavoo.net/live2/play3/3707794178.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",MOTORSPORT TV (1)
@@ -11273,20 +11453,20 @@ http://vavoo.net/live2/play3/3852454505.m3u8
 http://vavoo.net/live2/play3/701182840.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",NOW 90S (7)
 http://vavoo.net/live2/play3/1139327453.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",NOW SPORTS 1 (7)
+http://vavoo.net/live2/play3/267676869.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",NOW SPORTS 2 (7)
 http://vavoo.net/live2/play3/1213470229.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",NOW SPORTS 3 (7)
 http://vavoo.net/live2/play3/1966358437.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",NOW SPORTS 5 (7)
 http://vavoo.net/live2/play3/4201957893.m3u8
-#EXTINF:-1 tvg-id="" group-title="United Kingdom",NOW SPORTS 7 (7)
-http://vavoo.net/live2/play3/2159319397.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",NOW SPORTS 6 (7)
+http://vavoo.net/live2/play3/3184832725.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",NTD (1)
 http://vavoo.net/live2/play3/4258283046.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",ORIGINALS MOVIES (7)
 http://vavoo.net/live2/play3/603095719.m3u8
-#EXTINF:-1 tvg-id="" group-title="United Kingdom",PARAMOUNT (1)
-http://vavoo.net/live2/play3/704024972.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",PARAMOUNT (7)
 http://vavoo.net/live2/play3/3657750633.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",PCNE CHINESE (1)
@@ -11297,6 +11477,8 @@ http://vavoo.net/live2/play3/3513832794.m3u8
 http://vavoo.net/live2/play3/1530271692.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",PICK (1)
 http://vavoo.net/live2/play3/2328339096.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",PICK+1 (1)
+http://vavoo.net/live2/play3/2854656717.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",PITAARA (1)
 http://vavoo.net/live2/play3/2097333485.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",PLANET EARTH 2 24/7 (1)
@@ -11311,6 +11493,8 @@ http://vavoo.net/live2/play3/910170799.m3u8
 http://vavoo.net/live2/play3/2387777586.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",POP+1 (1)
 http://vavoo.net/live2/play3/4288396736.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",PORT VALE F. (7)
+http://vavoo.net/live2/play3/3358895979.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",PREMIER SPORT (1)
 http://vavoo.net/live2/play3/2536309420.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",PREMIER SPORT 2 (1)
@@ -11645,12 +11829,16 @@ http://vavoo.net/live2/play3/1060791337.m3u8
 http://vavoo.net/live2/play3/1610780956.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",SKYS PORTS ARENA (1)
 http://vavoo.net/live2/play3/1770964081.m3u8
-#EXTINF:-1 tvg-id="" group-title="United Kingdom",SKYS PORTS FOOTBALL (1)
-http://vavoo.net/live2/play3/3456283032.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",SKYS PORTS MAIN EVENT (1)
 http://vavoo.net/live2/play3/3251903105.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",SPFL 01 (MATCH TIME) (7)
 http://vavoo.net/live2/play3/2022665045.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",SPFL 02 (MATCH TIME) (7)
+http://vavoo.net/live2/play3/2450110007.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",SPFL 03 (MATCH TIME) (7)
+http://vavoo.net/live2/play3/2103115990.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",SPFL 04 (MATCH TIME) (7)
+http://vavoo.net/live2/play3/2624916146.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",SPFL 05 (MATCH TIME) (7)
 http://vavoo.net/live2/play3/1931983955.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",SPFL 06 (MATCH TIME) (7)
@@ -11673,6 +11861,8 @@ http://vavoo.net/live2/play3/1153967831.m3u8
 http://vavoo.net/live2/play3/3619055892.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",STEPHEN KING (7)
 http://vavoo.net/live2/play3/4139947938.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",STEVENAGE F. (7)
+http://vavoo.net/live2/play3/4134181795.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",STOCKPORT COUNTY F. (7)
 http://vavoo.net/live2/play3/2750141066.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",STRANGER THINGS (7)
@@ -11689,8 +11879,6 @@ http://vavoo.net/live2/play3/1879521194.m3u8
 http://vavoo.net/live2/play3/2472005079.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",SUPERRIX MOVIES (7)
 http://vavoo.net/live2/play3/54688465.m3u8
-#EXTINF:-1 tvg-id="" group-title="United Kingdom",SUPERSPORT 1 (7)
-http://vavoo.net/live2/play3/1061180402.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",SUPERSPORT 2 (7)
 http://vavoo.net/live2/play3/2027956514.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",SUPERSPORT 3 (7)
@@ -11733,6 +11921,8 @@ http://vavoo.net/live2/play3/1464425109.m3u8
 http://vavoo.net/live2/play3/1849634398.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",THE WITCHEER ꜱᴇƦꞮᴇ (7)
 http://vavoo.net/live2/play3/2515031072.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",TINY POP+1 (1)
+http://vavoo.net/live2/play3/1414100609.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",TJC (1)
 http://vavoo.net/live2/play3/3045212765.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",TLC (1)
@@ -11823,14 +12013,16 @@ http://vavoo.net/live2/play3/2472057422.m3u8
 http://vavoo.net/live2/play3/1608977213.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",VIAPLAY EVENT 10 (7)
 http://vavoo.net/live2/play3/2934487044.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",VIAPLAY EVENT 11 (7)
+http://vavoo.net/live2/play3/2475200948.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",VIAPLAY EVENT 12 (7)
 http://vavoo.net/live2/play3/3559451492.m3u8
-#EXTINF:-1 tvg-id="" group-title="United Kingdom",VIAPLAY EVENT 13 (7)
-http://vavoo.net/live2/play3/3913859796.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",VIAPLAY EVENT 14 (7)
 http://vavoo.net/live2/play3/1533550276.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",VIAPLAY EVENT 2 (7)
 http://vavoo.net/live2/play3/407335405.m3u8
+#EXTINF:-1 tvg-id="" group-title="United Kingdom",VIAPLAY EVENT 3 (7)
+http://vavoo.net/live2/play3/623335517.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",VIAPLAY EVENT 4 (7)
 http://vavoo.net/live2/play3/2533852237.m3u8
 #EXTINF:-1 tvg-id="" group-title="United Kingdom",VIAPLAY EVENT 5 (7)
@@ -11999,8 +12191,6 @@ http://vavoo.net/live2/play3/3354497993.m3u8
 http://vavoo.net/live2/play3/3988851775.m3u8
 #EXTINF:-1 tvg-id="" group-title="Portugal",CAÇAVISION (6)
 http://vavoo.net/live2/play3/3682477794.m3u8
-#EXTINF:-1 tvg-id="" group-title="Portugal",CBS REALITY (6)
-http://vavoo.net/live2/play3/3775102231.m3u8
 #EXTINF:-1 tvg-id="" group-title="Portugal",CINE MUNDO (6)
 http://vavoo.net/live2/play3/2596009475.m3u8
 #EXTINF:-1 tvg-id="" group-title="Portugal",CINEMUNDO (1)
@@ -12061,8 +12251,6 @@ http://vavoo.net/live2/play3/1814987647.m3u8
 http://vavoo.net/live2/play3/1631199830.m3u8
 #EXTINF:-1 tvg-id="" group-title="Portugal",ELEVEN SPORT 2 (1)
 http://vavoo.net/live2/play3/730790319.m3u8
-#EXTINF:-1 tvg-id="" group-title="Portugal",ELEVEN SPORT 2 (BACKUP) (1)
-http://vavoo.net/live2/play3/492504973.m3u8
 #EXTINF:-1 tvg-id="" group-title="Portugal",ELEVEN SPORT 3 (1)
 http://vavoo.net/live2/play3/384749599.m3u8
 #EXTINF:-1 tvg-id="" group-title="Portugal",ELEVEN SPORT 4 (1)
@@ -12489,6 +12677,8 @@ http://vavoo.net/live2/play3/2721165060.m3u8
 http://vavoo.net/live2/play3/885844520.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",24 TECHNO (7)
 http://vavoo.net/live2/play3/4223838354.m3u8
+#EXTINF:-1 tvg-id="" group-title="Russia",2X2 TV (7)
+http://vavoo.net/live2/play3/3157167544.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",360 TUNEBOX (7)
 http://vavoo.net/live2/play3/98281434.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",360 НОВОСТИ (1)
@@ -12501,6 +12691,8 @@ http://vavoo.net/live2/play3/2815985947.m3u8
 http://vavoo.net/live2/play3/1583546116.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",8 КАНАЛ (1)
 http://vavoo.net/live2/play3/2111492302.m3u8
+#EXTINF:-1 tvg-id="" group-title="Russia",A 2 (7)
+http://vavoo.net/live2/play3/3433129355.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",A1 (1)
 http://vavoo.net/live2/play3/2544875073.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",A2 (1)
@@ -12521,6 +12713,8 @@ http://vavoo.net/live2/play3/705803278.m3u8
 http://vavoo.net/live2/play3/1092341694.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",ANI (1)
 http://vavoo.net/live2/play3/2884774704.m3u8
+#EXTINF:-1 tvg-id="" group-title="Russia",ANI (7)
+http://vavoo.net/live2/play3/1885198975.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",ANIMAL PLANET (1)
 http://vavoo.net/live2/play3/4041383080.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",ANIMAL PLANET (1)
@@ -12587,6 +12781,8 @@ http://vavoo.net/live2/play3/2843827303.m3u8
 http://vavoo.net/live2/play3/4284671088.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",DISCOVERY CHANNEL (7)
 http://vavoo.net/live2/play3/2615704182.m3u8
+#EXTINF:-1 tvg-id="" group-title="Russia",DISCOVERY ID XTRA (7)
+http://vavoo.net/live2/play3/3076151845.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",DISCOVERY SCIENCE (1)
 http://vavoo.net/live2/play3/66532237.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",DISCOVERY SCIENCE (7)
@@ -12635,6 +12831,8 @@ http://vavoo.net/live2/play3/1154695860.m3u8
 http://vavoo.net/live2/play3/1862919275.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",FASHION TV (7)
 http://vavoo.net/live2/play3/3582494735.m3u8
+#EXTINF:-1 tvg-id="" group-title="Russia",FASTNFUNBOX (1)
+http://vavoo.net/live2/play3/2590559126.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",FIGHTBOX (1)
 http://vavoo.net/live2/play3/2335621669.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",FIRST CHANNEL (7)
@@ -12735,6 +12933,8 @@ http://vavoo.net/live2/play3/2408408197.m3u8
 http://vavoo.net/live2/play3/3481391360.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",LEOMAX24 (1)
 http://vavoo.net/live2/play3/143019046.m3u8
+#EXTINF:-1 tvg-id="" group-title="Russia",LIFE (7)
+http://vavoo.net/live2/play3/1326217428.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",MAMA (7)
 http://vavoo.net/live2/play3/3369192614.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",MATCH (MAT4) (7)
@@ -12757,8 +12957,6 @@ http://vavoo.net/live2/play3/342961684.m3u8
 http://vavoo.net/live2/play3/1015824518.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",MATCH PREMIERE (7)
 http://vavoo.net/live2/play3/969769750.m3u8
-#EXTINF:-1 tvg-id="" group-title="Russia",MATCH SPORTS [LIVE DURING EVENTS ONLY] (7)
-http://vavoo.net/live2/play3/513586767.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",MATCH TV (7)
 http://vavoo.net/live2/play3/2835002660.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",MATCH! PLANETA (7)
@@ -12785,6 +12983,8 @@ http://vavoo.net/live2/play3/749691114.m3u8
 http://vavoo.net/live2/play3/4120553343.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",MTV 80S (1)
 http://vavoo.net/live2/play3/3329616152.m3u8
+#EXTINF:-1 tvg-id="" group-title="Russia",MTV LIVE (7)
+http://vavoo.net/live2/play3/3870096228.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",MTV LIVE INTERNATIONAL (1)
 http://vavoo.net/live2/play3/1783586546.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",MULT TV (7)
@@ -12831,6 +13031,8 @@ http://vavoo.net/live2/play3/3733187162.m3u8
 http://vavoo.net/live2/play3/762422207.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",PARAMOUNT COMEDY (1)
 http://vavoo.net/live2/play3/4124291638.m3u8
+#EXTINF:-1 tvg-id="" group-title="Russia",PEH TB (7)
+http://vavoo.net/live2/play3/2621653193.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",PERVIY (7)
 http://vavoo.net/live2/play3/1459109869.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",PETPO (7)
@@ -12913,12 +13115,18 @@ http://vavoo.net/live2/play3/408491445.m3u8
 http://vavoo.net/live2/play3/3515755195.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",SOVERSHENNO SEKRETNO (7)
 http://vavoo.net/live2/play3/3369873388.m3u8
+#EXTINF:-1 tvg-id="" group-title="Russia",STAR (7)
+http://vavoo.net/live2/play3/3297014271.m3u8
+#EXTINF:-1 tvg-id="" group-title="Russia",STAR TB (7)
+http://vavoo.net/live2/play3/1226383418.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",TB 3 (7)
 http://vavoo.net/live2/play3/2914341648.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",TBA LIFE (7)
 http://vavoo.net/live2/play3/4160404107.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",TBC (7)
 http://vavoo.net/live2/play3/2026484172.m3u8
+#EXTINF:-1 tvg-id="" group-title="Russia",TELEPUTESHESTVYA (7)
+http://vavoo.net/live2/play3/1466461372.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",THT 4 (7)
 http://vavoo.net/live2/play3/316704812.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",THT MUSIC (7)
@@ -12947,8 +13155,6 @@ http://vavoo.net/live2/play3/1396764297.m3u8
 http://vavoo.net/live2/play3/2719692561.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",TRAVEL CHANNEL (7)
 http://vavoo.net/live2/play3/544684866.m3u8
-#EXTINF:-1 tvg-id="" group-title="Russia",TRAVEL+ (7)
-http://vavoo.net/live2/play3/1264565644.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",TRAVEL+ADVENTURE (1)
 http://vavoo.net/live2/play3/3900275397.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",TRAVEL+ADVENTURE (7)
@@ -13035,6 +13241,8 @@ http://vavoo.net/live2/play3/3740132435.m3u8
 http://vavoo.net/live2/play3/1708013294.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",ВАШ УСПЕХ (1)
 http://vavoo.net/live2/play3/1398960656.m3u8
+#EXTINF:-1 tvg-id="" group-title="Russia",ВОЛГОГРАД 24 (7)
+http://vavoo.net/live2/play3/1478256571.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",ГЛАЗАМИ ТУРИСТА (1)
 http://vavoo.net/live2/play3/1092469576.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",ДАГЕСТАН (7)
@@ -13151,6 +13359,8 @@ http://vavoo.net/live2/play3/2126923412.m3u8
 http://vavoo.net/live2/play3/643433035.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",МУЖСКОЕ КИНО (1)
 http://vavoo.net/live2/play3/1323079356.m3u8
+#EXTINF:-1 tvg-id="" group-title="Russia",МУЖСКОЕ КИНО (7)
+http://vavoo.net/live2/play3/1450089233.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",МУЖСКОЙ ТВ (1)
 http://vavoo.net/live2/play3/376877818.m3u8
 #EXTINF:-1 tvg-id="" group-title="Russia",МУЗ (1)
@@ -13453,6 +13663,8 @@ http://vavoo.net/live2/play3/948773408.m3u8
 http://vavoo.net/live2/play3/1065345372.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",CANAL+ EXTRA 5 (1)
 http://vavoo.net/live2/play3/99421072.m3u8
+#EXTINF:-1 tvg-id="" group-title="Poland",CANAL+ EXTRA 5 (6)
+http://vavoo.net/live2/play3/35637484.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",CANAL+ EXTRA 6 (1)
 http://vavoo.net/live2/play3/1112371520.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",CANAL+ EXTRA 6 (6)
@@ -13517,10 +13729,6 @@ http://vavoo.net/live2/play3/1624250107.m3u8
 http://vavoo.net/live2/play3/1789181436.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",CBEEBIES (6)
 http://vavoo.net/live2/play3/3497040704.m3u8
-#EXTINF:-1 tvg-id="" group-title="Poland",CBS EUROPA (1)
-http://vavoo.net/live2/play3/3350461588.m3u8
-#EXTINF:-1 tvg-id="" group-title="Poland",CBS EUROPA (6)
-http://vavoo.net/live2/play3/1257087524.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",CHILLIZET (1)
 http://vavoo.net/live2/play3/3963126898.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",CHILLIZET (6)
@@ -13579,6 +13787,8 @@ http://vavoo.net/live2/play3/1370117670.m3u8
 http://vavoo.net/live2/play3/3240539113.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",CNN (6)
 http://vavoo.net/live2/play3/1265854974.m3u8
+#EXTINF:-1 tvg-id="" group-title="Poland",COMEDY CENTRAL (1)
+http://vavoo.net/live2/play3/2863934479.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",COMEDY CENTRAL (6)
 http://vavoo.net/live2/play3/2907107187.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",COMEDY CENTRAL EXTRA (1)
@@ -13695,6 +13905,8 @@ http://vavoo.net/live2/play3/1930973399.m3u8
 http://vavoo.net/live2/play3/813632134.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",ENGLISH CLUB TV (1)
 http://vavoo.net/live2/play3/3749144802.m3u8
+#EXTINF:-1 tvg-id="" group-title="Poland",ENGLISH CLUB TV (6)
+http://vavoo.net/live2/play3/3435997044.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",EPIC DRAMA (1)
 http://vavoo.net/live2/play3/368461185.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",EPIC DRAMA (6)
@@ -13707,6 +13919,8 @@ http://vavoo.net/live2/play3/208815548.m3u8
 http://vavoo.net/live2/play3/3645374252.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",ESKA TV EXTRA (1)
 http://vavoo.net/live2/play3/1570023378.m3u8
+#EXTINF:-1 tvg-id="" group-title="Poland",ESKA TV EXTRA (6)
+http://vavoo.net/live2/play3/330744242.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",ESKA TV ROCK (1)
 http://vavoo.net/live2/play3/1360465351.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",ESKA TV ROCK (6)
@@ -13783,8 +13997,6 @@ http://vavoo.net/live2/play3/957215414.m3u8
 http://vavoo.net/live2/play3/1910932053.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",FX (1)
 http://vavoo.net/live2/play3/2855215462.m3u8
-#EXTINF:-1 tvg-id="" group-title="Poland",FX (6)
-http://vavoo.net/live2/play3/1259985177.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",FX COMEDY (1)
 http://vavoo.net/live2/play3/939581601.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",FX COMEDY (6)
@@ -13827,6 +14039,8 @@ http://vavoo.net/live2/play3/132683279.m3u8
 http://vavoo.net/live2/play3/220470957.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",HOME TV (6)
 http://vavoo.net/live2/play3/3625034813.m3u8
+#EXTINF:-1 tvg-id="" group-title="Poland",ID (1)
+http://vavoo.net/live2/play3/2525432524.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",INULTRA (1)
 http://vavoo.net/live2/play3/151682869.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",INULTRA (6)
@@ -13841,6 +14055,8 @@ http://vavoo.net/live2/play3/3278951730.m3u8
 http://vavoo.net/live2/play3/2371007314.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",JUNIOR CHANNEL (1)
 http://vavoo.net/live2/play3/1339373232.m3u8
+#EXTINF:-1 tvg-id="" group-title="Poland",JUNIOR CHANNEL (6)
+http://vavoo.net/live2/play3/1210578380.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",JUNIOR MUSIC (1)
 http://vavoo.net/live2/play3/4244586013.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",JUNIOR MUSIC (6)
@@ -13869,6 +14085,8 @@ http://vavoo.net/live2/play3/3835728502.m3u8
 http://vavoo.net/live2/play3/1045552386.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",KSW PPV (MATCH TIME) (6)
 http://vavoo.net/live2/play3/2158024132.m3u8
+#EXTINF:-1 tvg-id="" group-title="Poland",KUCHNIA (1)
+http://vavoo.net/live2/play3/77576482.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",KUCHNIA+ (1)
 http://vavoo.net/live2/play3/313028877.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",KUCHNIA+ (6)
@@ -14017,8 +14235,6 @@ http://vavoo.net/live2/play3/926991235.m3u8
 http://vavoo.net/live2/play3/189043094.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",POLSAT CAFE (6)
 http://vavoo.net/live2/play3/3413559872.m3u8
-#EXTINF:-1 tvg-id="" group-title="Poland",POLSAT DOKU (1)
-http://vavoo.net/live2/play3/2973917914.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",POLSAT DOKU (6)
 http://vavoo.net/live2/play3/1307720792.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",POLSAT FILM (1)
@@ -14197,6 +14413,8 @@ http://vavoo.net/live2/play3/681181639.m3u8
 http://vavoo.net/live2/play3/1618047268.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",SPORTKLUB (1)
 http://vavoo.net/live2/play3/2627011267.m3u8
+#EXTINF:-1 tvg-id="" group-title="Poland",SPORTOWA TV (1)
+http://vavoo.net/live2/play3/764437142.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",SPORTOWA TV (6)
 http://vavoo.net/live2/play3/1591065190.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",STARS TV (6)
@@ -14217,8 +14435,6 @@ http://vavoo.net/live2/play3/3165750608.m3u8
 http://vavoo.net/live2/play3/3531965266.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",SUNDANCE TV (6)
 http://vavoo.net/live2/play3/2713738146.m3u8
-#EXTINF:-1 tvg-id="" group-title="Poland",SUPER EXPRESS TV (1)
-http://vavoo.net/live2/play3/523846803.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",SUPER EXPRESS TV (6)
 http://vavoo.net/live2/play3/1279805679.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",SUPER POLSAT (1)
@@ -14525,6 +14741,8 @@ http://vavoo.net/live2/play3/346735212.m3u8
 http://vavoo.net/live2/play3/2667518075.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",TVT ZGORZELEC (1)
 http://vavoo.net/live2/play3/3469576834.m3u8
+#EXTINF:-1 tvg-id="" group-title="Poland",TVT ZGORZELEC (6)
+http://vavoo.net/live2/play3/2163207394.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",ULTRA TV (1)
 http://vavoo.net/live2/play3/819555766.m3u8
 #EXTINF:-1 tvg-id="" group-title="Poland",ULTRA TV (6)
@@ -14599,12 +14817,12 @@ http://vavoo.net/live2/play3/3550013956.m3u8
 http://vavoo.net/live2/play3/2832823814.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",1MUSIC CHANNEL (7)
 http://vavoo.net/live2/play3/3715402689.m3u8
-#EXTINF:-1 tvg-id="" group-title="Romania",2020 FILM (7)
-http://vavoo.net/live2/play3/704539726.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",2021 FILM (7)
 http://vavoo.net/live2/play3/3325822832.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",2022 FILM (7)
 http://vavoo.net/live2/play3/755743859.m3u8
+#EXTINF:-1 tvg-id="" group-title="Romania",6 TV (7)
+http://vavoo.net/live2/play3/2359203330.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",ACASA (7)
 http://vavoo.net/live2/play3/1935806021.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",ACASA GOLD (7)
@@ -14637,6 +14855,8 @@ http://vavoo.net/live2/play3/2141477116.m3u8
 http://vavoo.net/live2/play3/2135143941.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",ARCADIA WORLD (7)
 http://vavoo.net/live2/play3/1671620914.m3u8
+#EXTINF:-1 tvg-id="" group-title="Romania",ARDEAL TV (7)
+http://vavoo.net/live2/play3/3491626627.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",ARGES TV (7)
 http://vavoo.net/live2/play3/1985752732.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",ATOMIC ACADEMY TV (7)
@@ -14655,6 +14875,8 @@ http://vavoo.net/live2/play3/927710249.m3u8
 http://vavoo.net/live2/play3/2107939798.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",AXN SPIN (1)
 http://vavoo.net/live2/play3/4061739203.m3u8
+#EXTINF:-1 tvg-id="" group-title="Romania",AXN WHITE (7)
+http://vavoo.net/live2/play3/2377470007.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",AXN WITH (1)
 http://vavoo.net/live2/play3/3021802433.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",B 1 (7)
@@ -14687,26 +14909,22 @@ http://vavoo.net/live2/play3/3979512919.m3u8
 http://vavoo.net/live2/play3/682895493.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",CARTOON NETWORK (7)
 http://vavoo.net/live2/play3/3702884132.m3u8
+#EXTINF:-1 tvg-id="" group-title="Romania",CATINE (7)
+http://vavoo.net/live2/play3/3985120529.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",CBS REALITY (7)
 http://vavoo.net/live2/play3/1219133865.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",CI (7)
 http://vavoo.net/live2/play3/973603559.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",CINEMA ACTIUNE (7)
 http://vavoo.net/live2/play3/2403606940.m3u8
-#EXTINF:-1 tvg-id="" group-title="Romania",CINEMA AVENTURA (7)
-http://vavoo.net/live2/play3/257381424.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",CINEMA COMEDIE (7)
 http://vavoo.net/live2/play3/1182023284.m3u8
-#EXTINF:-1 tvg-id="" group-title="Romania",CINEMA CRIME (7)
-http://vavoo.net/live2/play3/3835264902.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",CINEMA DRAMA (7)
 http://vavoo.net/live2/play3/1184365288.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",CINEMA FICTION (7)
 http://vavoo.net/live2/play3/2192620442.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",CINEMA KIDS-DUBLAT (7)
 http://vavoo.net/live2/play3/1804294415.m3u8
-#EXTINF:-1 tvg-id="" group-title="Romania",CINEMA THIRLLER (7)
-http://vavoo.net/live2/play3/1395612680.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",CINEMARATON (1)
 http://vavoo.net/live2/play3/2573055575.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",CINEMARATON (7)
@@ -14733,6 +14951,8 @@ http://vavoo.net/live2/play3/3089743655.m3u8
 http://vavoo.net/live2/play3/2692994546.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",CRIME & INVESTIGATION NETWORK (1)
 http://vavoo.net/live2/play3/95539373.m3u8
+#EXTINF:-1 tvg-id="" group-title="Romania",CROMTEL TV (7)
+http://vavoo.net/live2/play3/24953665.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",DAVINCI LEARNING (1)
 http://vavoo.net/live2/play3/2378573400.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",DIGI 24 (1)
@@ -14787,8 +15007,6 @@ http://vavoo.net/live2/play3/2323251357.m3u8
 http://vavoo.net/live2/play3/2795339378.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",DISNEY CHANNEL (7)
 http://vavoo.net/live2/play3/3435039959.m3u8
-#EXTINF:-1 tvg-id="" group-title="Romania",DISNEY JR (7)
-http://vavoo.net/live2/play3/1786676661.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",DISNEY JUNIOR (1)
 http://vavoo.net/live2/play3/2102228766.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",DIVA CHANNEL (7)
@@ -14805,6 +15023,10 @@ http://vavoo.net/live2/play3/455507840.m3u8
 http://vavoo.net/live2/play3/1059974583.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",DUCK TV (7)
 http://vavoo.net/live2/play3/336184142.m3u8
+#EXTINF:-1 tvg-id="" group-title="Romania",DUNA TV (7)
+http://vavoo.net/live2/play3/1954953425.m3u8
+#EXTINF:-1 tvg-id="" group-title="Romania",E! (7)
+http://vavoo.net/live2/play3/1158929782.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",E! ENTERTAINMENT (1)
 http://vavoo.net/live2/play3/3166915380.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",E! ENTERTAINMENT (7)
@@ -14891,6 +15113,8 @@ http://vavoo.net/live2/play3/2789140912.m3u8
 http://vavoo.net/live2/play3/3650845286.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",HIT MUSIC (7)
 http://vavoo.net/live2/play3/4231179379.m3u8
+#EXTINF:-1 tvg-id="" group-title="Romania",HORA TV (7)
+http://vavoo.net/live2/play3/82053714.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",I UMOR-S09 (7)
 http://vavoo.net/live2/play3/2984593260.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",I UMOR-S10 (7)
@@ -14925,26 +15149,26 @@ http://vavoo.net/live2/play3/264126497.m3u8
 http://vavoo.net/live2/play3/3229216352.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",KISS TV (7)
 http://vavoo.net/live2/play3/3120381441.m3u8
-#EXTINF:-1 tvg-id="" group-title="Romania",L.UMOR-S11 (7)
-http://vavoo.net/live2/play3/881638869.m3u8
-#EXTINF:-1 tvg-id="" group-title="Romania",LAS FIERBINTI SERIA 18 (7)
-http://vavoo.net/live2/play3/4059883971.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",LAS FIERBINTI SERIA 19 (7)
 http://vavoo.net/live2/play3/3432824947.m3u8
+#EXTINF:-1 tvg-id="" group-title="Romania",LAS FIERBINTI SERIA 20 (7)
+http://vavoo.net/live2/play3/1192808620.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",LAS FIERBINTI SERIA 21 (7)
 http://vavoo.net/live2/play3/2054748444.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",LOOK PLUS (1)
 http://vavoo.net/live2/play3/3493794502.m3u8
-#EXTINF:-1 tvg-id="" group-title="Romania",LOOK PLUS (7)
-http://vavoo.net/live2/play3/398986975.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",LOOK SPORT (1)
 http://vavoo.net/live2/play3/3381201599.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",M9TV (7)
 http://vavoo.net/live2/play3/2414002905.m3u8
+#EXTINF:-1 tvg-id="" group-title="Romania",MASHA (7)
+http://vavoo.net/live2/play3/1310950803.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",MDI TV (7)
 http://vavoo.net/live2/play3/3310061966.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",MEDIA SUD (7)
 http://vavoo.net/live2/play3/2745420672.m3u8
+#EXTINF:-1 tvg-id="" group-title="Romania",MEDICOOL TV (7)
+http://vavoo.net/live2/play3/2424114096.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",MEGAMAX (1)
 http://vavoo.net/live2/play3/3818331108.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",METROPOLA TV (7)
@@ -14965,6 +15189,8 @@ http://vavoo.net/live2/play3/2129120495.m3u8
 http://vavoo.net/live2/play3/3546223306.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",MTV 00 (7)
 http://vavoo.net/live2/play3/1225205721.m3u8
+#EXTINF:-1 tvg-id="" group-title="Romania",MTV DANCE (7)
+http://vavoo.net/live2/play3/1464264945.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",MTV HITS (7)
 http://vavoo.net/live2/play3/2992909400.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",MTV LIVE (7)
@@ -15009,6 +15235,8 @@ http://vavoo.net/live2/play3/3510040414.m3u8
 http://vavoo.net/live2/play3/181751695.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",OBSERVATOR NEWS (7)
 http://vavoo.net/live2/play3/130908298.m3u8
+#EXTINF:-1 tvg-id="" group-title="Romania",ORANGE SPORT 1 (7)
+http://vavoo.net/live2/play3/3731501465.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",ORANGE SPORT 3 (7)
 http://vavoo.net/live2/play3/2762629881.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",ORANGE SPORT 4 (7)
@@ -15039,10 +15267,10 @@ http://vavoo.net/live2/play3/2971289720.m3u8
 http://vavoo.net/live2/play3/714920047.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",PRO 2 (1)
 http://vavoo.net/live2/play3/420221408.m3u8
-#EXTINF:-1 tvg-id="" group-title="Romania",PRO 2 (7)
-http://vavoo.net/live2/play3/456390639.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",PRO ARENA (7)
 http://vavoo.net/live2/play3/1834083224.m3u8
+#EXTINF:-1 tvg-id="" group-title="Romania",PRO FIT (7)
+http://vavoo.net/live2/play3/2929793917.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",PRO GOLD (1)
 http://vavoo.net/live2/play3/466874382.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",PRO GOLD (7)
@@ -15093,6 +15321,8 @@ http://vavoo.net/live2/play3/3049277967.m3u8
 http://vavoo.net/live2/play3/471053961.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",SERIALE- VLAD (7)
 http://vavoo.net/live2/play3/3375575186.m3u8
+#EXTINF:-1 tvg-id="" group-title="Romania",SKY SHOWTIME 1 (7)
+http://vavoo.net/live2/play3/1816185747.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",SKY SHOWTIME 2 (7)
 http://vavoo.net/live2/play3/736145731.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",SPERANTA TV (7)
@@ -15185,8 +15415,6 @@ http://vavoo.net/live2/play3/3441791596.m3u8
 http://vavoo.net/live2/play3/3112950329.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",VIASAT HISTORY (7)
 http://vavoo.net/live2/play3/3551013020.m3u8
-#EXTINF:-1 tvg-id="" group-title="Romania",VIASAT KINO (7)
-http://vavoo.net/live2/play3/78662696.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",VIASAT NATURE (1)
 http://vavoo.net/live2/play3/97535420.m3u8
 #EXTINF:-1 tvg-id="" group-title="Romania",VIASAT NATURE (7)
@@ -15261,10 +15489,14 @@ http://vavoo.net/live2/play3/2107671589.m3u8
 http://vavoo.net/live2/play3/652966221.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",ARENA SPORT 4 SRB (7)
 http://vavoo.net/live2/play3/3303212238.m3u8
+#EXTINF:-1 tvg-id="" group-title="Balkans",ARENA SPORT 5 (1)
+http://vavoo.net/live2/play3/2628026938.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",ARENA SPORT 5 (6)
 http://vavoo.net/live2/play3/1086369173.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",ARENA SPORT 5 [LIVE DURING EVENTS ONLY] (7)
 http://vavoo.net/live2/play3/2118074007.m3u8
+#EXTINF:-1 tvg-id="" group-title="Balkans",ARENA SPORT 5 PREMIUM (6)
+http://vavoo.net/live2/play3/2306254838.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",ARENA SPORT 5 SRB (7)
 http://vavoo.net/live2/play3/3549958285.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",ARENA SPORT 6 SRB (7)
@@ -15323,14 +15555,10 @@ http://vavoo.net/live2/play3/2523260552.m3u8
 http://vavoo.net/live2/play3/3519388760.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",CINE+ SELECT 4 (7)
 http://vavoo.net/live2/play3/1585801720.m3u8
-#EXTINF:-1 tvg-id="" group-title="Balkans",CINE+ SELECT 5 (7)
-http://vavoo.net/live2/play3/1675968584.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",CINE+ SELECT 6 (7)
 http://vavoo.net/live2/play3/608516760.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",CINE+ SELECT 7 (7)
 http://vavoo.net/live2/play3/421860136.m3u8
-#EXTINF:-1 tvg-id="" group-title="Balkans",CINE+ SELECT 9 (7)
-http://vavoo.net/live2/play3/2786438473.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",CINEMA TV BH (7)
 http://vavoo.net/live2/play3/3863662541.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",CINEMANIA (1)
@@ -15353,16 +15581,12 @@ http://vavoo.net/live2/play3/3780174251.m3u8
 http://vavoo.net/live2/play3/1294430320.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",CINESTAR ACTION TV (7)
 http://vavoo.net/live2/play3/3874892108.m3u8
-#EXTINF:-1 tvg-id="" group-title="Balkans",CINESTAR COMEDY (7)
-http://vavoo.net/live2/play3/1202980829.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",CINESTAR FANTASY (1)
 http://vavoo.net/live2/play3/2089535721.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",CINESTAR FANTASY (7)
 http://vavoo.net/live2/play3/2407104780.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",CINESTAR PREMIERE 1 (1)
 http://vavoo.net/live2/play3/2024576859.m3u8
-#EXTINF:-1 tvg-id="" group-title="Balkans",CINESTAR PREMIERE 1 (7)
-http://vavoo.net/live2/play3/2090315961.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",CINESTAR PREMIERE 2 (1)
 http://vavoo.net/live2/play3/1057811851.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",CINESTAR PREMIERE 2 (7)
@@ -15385,8 +15609,12 @@ http://vavoo.net/live2/play3/198071826.m3u8
 http://vavoo.net/live2/play3/3576189761.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",CINESTAR TV PREMIERE 2 (6)
 http://vavoo.net/live2/play3/2458397073.m3u8
+#EXTINF:-1 tvg-id="" group-title="Balkans",CITY TV (6)
+http://vavoo.net/live2/play3/2973008054.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",CITYPLAY (7)
 http://vavoo.net/live2/play3/3120372067.m3u8
+#EXTINF:-1 tvg-id="" group-title="Balkans",CMC TV (7)
+http://vavoo.net/live2/play3/2344983146.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",CRIME & INVESTIGATION (7)
 http://vavoo.net/live2/play3/1184655216.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",CRIME+ INVESTIGATION (6)
@@ -15411,6 +15639,8 @@ http://vavoo.net/live2/play3/2253936606.m3u8
 http://vavoo.net/live2/play3/1789028490.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",DISCOVERY WORLD (6)
 http://vavoo.net/live2/play3/3759973215.m3u8
+#EXTINF:-1 tvg-id="" group-title="Balkans",DISNEY CHANEL (7)
+http://vavoo.net/live2/play3/1846596197.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",DISNEY CHANNEL (1)
 http://vavoo.net/live2/play3/3093326914.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",DIVA (6)
@@ -15597,8 +15827,6 @@ http://vavoo.net/live2/play3/2426400935.m3u8
 http://vavoo.net/live2/play3/2919225623.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",HRT 4 (7)
 http://vavoo.net/live2/play3/534709511.m3u8
-#EXTINF:-1 tvg-id="" group-title="Balkans",IDJ KIDS (7)
-http://vavoo.net/live2/play3/2494427928.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",IDJ TV (7)
 http://vavoo.net/live2/play3/789293011.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",INFORMER TV (6)
@@ -15627,6 +15855,8 @@ http://vavoo.net/live2/play3/1392680291.m3u8
 http://vavoo.net/live2/play3/1571019946.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",KLASIK TV (1)
 http://vavoo.net/live2/play3/4019883638.m3u8
+#EXTINF:-1 tvg-id="" group-title="Balkans",KLASIK TV (7)
+http://vavoo.net/live2/play3/2775951753.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",LOONEY TUNES (7)
 http://vavoo.net/live2/play3/2107037648.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",LOV I RIBOLOV (1)
@@ -15673,8 +15903,6 @@ http://vavoo.net/live2/play3/728921476.m3u8
 http://vavoo.net/live2/play3/243810847.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",N1 (6)
 http://vavoo.net/live2/play3/1348777290.m3u8
-#EXTINF:-1 tvg-id="" group-title="Balkans",N1 SRB (7)
-http://vavoo.net/live2/play3/2826018474.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",NAT GEO (6)
 http://vavoo.net/live2/play3/822301016.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",NAT GEO (7)
@@ -15763,12 +15991,8 @@ http://vavoo.net/live2/play3/109704644.m3u8
 http://vavoo.net/live2/play3/3378858921.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",PINK ACTION (1)
 http://vavoo.net/live2/play3/1266026394.m3u8
-#EXTINF:-1 tvg-id="" group-title="Balkans",PINK ACTION (7)
-http://vavoo.net/live2/play3/241827126.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",PINK BH (6)
 http://vavoo.net/live2/play3/2333021344.m3u8
-#EXTINF:-1 tvg-id="" group-title="Balkans",PINK BH (7)
-http://vavoo.net/live2/play3/1354766451.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",PINK BH (BACKUP) (7)
 http://vavoo.net/live2/play3/1798049468.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",PINK BRAVO (1)
@@ -15853,8 +16077,6 @@ http://vavoo.net/live2/play3/2231709942.m3u8
 http://vavoo.net/live2/play3/4204456808.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",PINK PLUS (1)
 http://vavoo.net/live2/play3/500020483.m3u8
-#EXTINF:-1 tvg-id="" group-title="Balkans",PINK PLUS (7)
-http://vavoo.net/live2/play3/1461883644.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",PINK PLUS TV (7)
 http://vavoo.net/live2/play3/2497251648.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",PINK PREMIUM (1)
@@ -16035,8 +16257,6 @@ http://vavoo.net/live2/play3/2358818641.m3u8
 http://vavoo.net/live2/play3/3267023153.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",SPORT KLUB 3 (7)
 http://vavoo.net/live2/play3/23764060.m3u8
-#EXTINF:-1 tvg-id="" group-title="Balkans",SPORT KLUB 4 (1)
-http://vavoo.net/live2/play3/1052273473.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",SPORT KLUB 4 (6)
 http://vavoo.net/live2/play3/1889144097.m3u8
 #EXTINF:-1 tvg-id="" group-title="Balkans",SPORT KLUB 5 (6)
@@ -16179,6 +16399,8 @@ http://vavoo.net/live2/play3/1416666208.m3u8
 http://vavoo.net/live2/play3/2346570201.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",24 KITCHEN (6)
 http://vavoo.net/live2/play3/1629878879.m3u8
+#EXTINF:-1 tvg-id="" group-title="Albania",24 KITCHEN (7)
+http://vavoo.net/live2/play3/1845492017.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",3 PLUS (1)
 http://vavoo.net/live2/play3/3601055712.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",4+SHQIP (6)
@@ -16201,8 +16423,6 @@ http://vavoo.net/live2/play3/571231321.m3u8
 http://vavoo.net/live2/play3/2914513038.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",ABC STORY (6)
 http://vavoo.net/live2/play3/413654390.m3u8
-#EXTINF:-1 tvg-id="" group-title="Albania",AHWAZ (1)
-http://vavoo.net/live2/play3/2746351095.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",ALAM (360P) [NOT 24/7] (1)
 http://vavoo.net/live2/play3/2249421712.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",ALB ISLAM (1)
@@ -16315,6 +16535,8 @@ http://vavoo.net/live2/play3/532224411.m3u8
 http://vavoo.net/live2/play3/2788763044.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",ATV (6)
 http://vavoo.net/live2/play3/2232980229.m3u8
+#EXTINF:-1 tvg-id="" group-title="Albania",ATV (7)
+http://vavoo.net/live2/play3/4162907038.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",AYAM (1)
 http://vavoo.net/live2/play3/1371293854.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",BABY BUS (6)
@@ -16591,8 +16813,6 @@ http://vavoo.net/live2/play3/1792604689.m3u8
 http://vavoo.net/live2/play3/2556105227.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",FIERI TV (6)
 http://vavoo.net/live2/play3/3013772736.m3u8
-#EXTINF:-1 tvg-id="" group-title="Albania",FIGHT BOX (7)
-http://vavoo.net/live2/play3/3408901292.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",FILM ACTION (6)
 http://vavoo.net/live2/play3/879147625.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",FILM AKSION (1)
@@ -16749,10 +16969,6 @@ http://vavoo.net/live2/play3/3213949728.m3u8
 http://vavoo.net/live2/play3/3719559985.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",GLOBI TV (6)
 http://vavoo.net/live2/play3/3803363157.m3u8
-#EXTINF:-1 tvg-id="" group-title="Albania",GOLD 4 (7)
-http://vavoo.net/live2/play3/221329206.m3u8
-#EXTINF:-1 tvg-id="" group-title="Albania",HAYAT TV (720P) (1)
-http://vavoo.net/live2/play3/1022337640.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",HAYAT TV (720P) (BACKUP) (1)
 http://vavoo.net/live2/play3/4205048814.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",HBO (6)
@@ -16821,6 +17037,8 @@ http://vavoo.net/live2/play3/3201621050.m3u8
 http://vavoo.net/live2/play3/3032855494.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",ILLYRIAN NETFLIX LUFT (6)
 http://vavoo.net/live2/play3/721014769.m3u8
+#EXTINF:-1 tvg-id="" group-title="Albania",INVESTIGATION DISCOVERY (6)
+http://vavoo.net/live2/play3/1343767757.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",IRAQIA (720P) (1)
 http://vavoo.net/live2/play3/2240654295.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",IRAQIA NEWS (720P) (1)
@@ -16979,6 +17197,8 @@ http://vavoo.net/live2/play3/3488142072.m3u8
 http://vavoo.net/live2/play3/87812266.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",KUJTESA SPORT 1 [LIVE DURING EVENTS ONLY] (7)
 http://vavoo.net/live2/play3/158095501.m3u8
+#EXTINF:-1 tvg-id="" group-title="Albania",KUJTESA SPORT 2 [LIVE DURING EVENTS ONLY] (7)
+http://vavoo.net/live2/play3/440689150.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",KUJTESA SPORT 3 (6)
 http://vavoo.net/live2/play3/2147204042.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",KUJTESA SPORT 3 [LIVE DURING EVENTS ONLY] (7)
@@ -17035,6 +17255,8 @@ http://vavoo.net/live2/play3/2414744747.m3u8
 http://vavoo.net/live2/play3/2452179610.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",MAALI TV (FHD) (1)
 http://vavoo.net/live2/play3/138464088.m3u8
+#EXTINF:-1 tvg-id="" group-title="Albania",MAAREF (350P) (1)
+http://vavoo.net/live2/play3/4227869646.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",MAHDI (1)
 http://vavoo.net/live2/play3/3167847694.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",MAMLAKA TV (FHD) (1)
@@ -17161,8 +17383,6 @@ http://vavoo.net/live2/play3/1686084066.m3u8
 http://vavoo.net/live2/play3/3820680754.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",PRO 1 (6)
 http://vavoo.net/live2/play3/148158826.m3u8
-#EXTINF:-1 tvg-id="" group-title="Albania",PRO 1 (7)
-http://vavoo.net/live2/play3/1696086185.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",QANAT 9 (720P) (1)
 http://vavoo.net/live2/play3/917032674.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",QURAN AL KAREEM TV (MECCA) (720P) [NOT 24/7] (1)
@@ -17415,8 +17635,6 @@ http://vavoo.net/live2/play3/3910366290.m3u8
 http://vavoo.net/live2/play3/4066508938.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",SUPER SPORT 1 (1)
 http://vavoo.net/live2/play3/36852436.m3u8
-#EXTINF:-1 tvg-id="" group-title="Albania",SUPER SPORT 1 (7)
-http://vavoo.net/live2/play3/785975158.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",SUPER SPORT 1 (BACKUP) (1)
 http://vavoo.net/live2/play3/1610403957.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",SUPER SPORT 2 (1)
@@ -17553,6 +17771,8 @@ http://vavoo.net/live2/play3/2226219924.m3u8
 http://vavoo.net/live2/play3/3563142658.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",TEVE FANTASY (6)
 http://vavoo.net/live2/play3/2556634658.m3u8
+#EXTINF:-1 tvg-id="" group-title="Albania",TEVE SHQIP (6)
+http://vavoo.net/live2/play3/2784295539.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",TIBO ACTION (6)
 http://vavoo.net/live2/play3/3462334104.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",TIBO COMEDY (6)
@@ -17627,12 +17847,16 @@ http://vavoo.net/live2/play3/1541372371.m3u8
 http://vavoo.net/live2/play3/1999907953.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",TRING INTERNACIONAL (1)
 http://vavoo.net/live2/play3/4129036039.m3u8
+#EXTINF:-1 tvg-id="" group-title="Albania",TRING INTERNATIONAL (7)
+http://vavoo.net/live2/play3/928361076.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",TRING KIDS (7)
 http://vavoo.net/live2/play3/3865243659.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",TRING LIFE (1)
 http://vavoo.net/live2/play3/827384229.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",TRING LIFE (7)
 http://vavoo.net/live2/play3/1322203707.m3u8
+#EXTINF:-1 tvg-id="" group-title="Albania",TRING MAX (7)
+http://vavoo.net/live2/play3/1687804579.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",TRING PLANET (1)
 http://vavoo.net/live2/play3/871405075.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",TRING PLANET (7)
@@ -17685,8 +17909,12 @@ http://vavoo.net/live2/play3/1805478397.m3u8
 http://vavoo.net/live2/play3/4173247264.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",TURBO CHANNEL (7)
 http://vavoo.net/live2/play3/3550946814.m3u8
+#EXTINF:-1 tvg-id="" group-title="Albania",TV 21 MACEDONIA (6)
+http://vavoo.net/live2/play3/3087469928.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",TV 7 ALBANIA (6)
 http://vavoo.net/live2/play3/256261399.m3u8
+#EXTINF:-1 tvg-id="" group-title="Albania",TV ARBËRIA 1 (6)
+http://vavoo.net/live2/play3/3764207849.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",TV ASHKALI ILAHI (1)
 http://vavoo.net/live2/play3/857530317.m3u8
 #EXTINF:-1 tvg-id="" group-title="Albania",TV DIASPORA (6)
@@ -17815,8 +18043,6 @@ http://vavoo.net/live2/play3/1708359465.m3u8
 http://vavoo.net/live2/play3/3208497021.m3u8
 #EXTINF:-1 tvg-id="" group-title="Bulgaria",AXN BLACK (6)
 http://vavoo.net/live2/play3/3788101792.m3u8
-#EXTINF:-1 tvg-id="" group-title="Bulgaria",AXN WHITE (6)
-http://vavoo.net/live2/play3/299373377.m3u8
 #EXTINF:-1 tvg-id="" group-title="Bulgaria",BABY TV (6)
 http://vavoo.net/live2/play3/3429908435.m3u8
 #EXTINF:-1 tvg-id="" group-title="Bulgaria",BABY TV (7)
@@ -17879,6 +18105,8 @@ http://vavoo.net/live2/play3/2945858102.m3u8
 http://vavoo.net/live2/play3/3949964981.m3u8
 #EXTINF:-1 tvg-id="" group-title="Bulgaria",DISCOVERY CHANNEL (7)
 http://vavoo.net/live2/play3/1337595654.m3u8
+#EXTINF:-1 tvg-id="" group-title="Bulgaria",DISCOVERY SCIENCE (7)
+http://vavoo.net/live2/play3/609687320.m3u8
 #EXTINF:-1 tvg-id="" group-title="Bulgaria",DISCOVERY WORLD (6)
 http://vavoo.net/live2/play3/1266114284.m3u8
 #EXTINF:-1 tvg-id="" group-title="Bulgaria",DIZI CHANNEL (6)
@@ -18063,14 +18291,16 @@ http://vavoo.net/live2/play3/681770962.m3u8
 http://vavoo.net/live2/play3/3772974425.m3u8
 #EXTINF:-1 tvg-id="" group-title="Bulgaria",WORLD FIGHT CHANNEL (7)
 http://vavoo.net/live2/play3/1799700824.m3u8
+#EXTINF:-1 tvg-id="" group-title="Arabia",(ALGERIA) CNA TV (1)
+http://vavoo.net/live2/play3/907894234.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",(ALGERIA) EL BILAD TV (1)
 http://vavoo.net/live2/play3/1057827735.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",1 TV (1)
 http://vavoo.net/live2/play3/799920857.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",13MAX TELEVISIÓN (1)
 http://vavoo.net/live2/play3/3991265348.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",2M MONDE (360P) (1)
-http://vavoo.net/live2/play3/1898402275.m3u8
+#EXTINF:-1 tvg-id="" group-title="Arabia",2M TNT (1)
+http://vavoo.net/live2/play3/3811837368.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",5 SATELITAL (1)
 http://vavoo.net/live2/play3/609422302.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",5ARG: V CORRIENTES (1)
@@ -18093,6 +18323,8 @@ http://vavoo.net/live2/play3/2987950709.m3u8
 http://vavoo.net/live2/play3/2407050181.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",[KSA] KSA SSC 4 (1)
 http://vavoo.net/live2/play3/1029208021.m3u8
+#EXTINF:-1 tvg-id="" group-title="Arabia",[KSA] KSA SSC 5 (1)
+http://vavoo.net/live2/play3/3694181.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",[KSA] KSA SSC 6 (1)
 http://vavoo.net/live2/play3/1201153205.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",[KSA] KSA SSC 7 (1)
@@ -18133,6 +18365,10 @@ http://vavoo.net/live2/play3/2624165879.m3u8
 http://vavoo.net/live2/play3/2527895278.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",[SPO] AL KASS SPORTS 1 (1)
 http://vavoo.net/live2/play3/802414655.m3u8
+#EXTINF:-1 tvg-id="" group-title="Arabia",[SPO] AL KASS SPORTS 2 (1)
+http://vavoo.net/live2/play3/1752406767.m3u8
+#EXTINF:-1 tvg-id="" group-title="Arabia",[SPO] AL KASS SPORTS 3 (1)
+http://vavoo.net/live2/play3/1427354463.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",[SPO] AL KASS SPORTS 4 (1)
 http://vavoo.net/live2/play3/3878907727.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",[SPO] AL KASS SPORTS 5 (1)
@@ -18159,8 +18395,6 @@ http://vavoo.net/live2/play3/1123778687.m3u8
 http://vavoo.net/live2/play3/3036573540.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",ABU DHABI DRAMA (1)
 http://vavoo.net/live2/play3/392730275.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",ABU DHABI SPORT ASIA 1 (1)
-http://vavoo.net/live2/play3/3742208214.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",ABU DHABI SPORT ASIA 2 (1)
 http://vavoo.net/live2/play3/2561534470.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",ABU DHABI SPORTS 1 (FHD) (1)
@@ -18171,8 +18405,6 @@ http://vavoo.net/live2/play3/2359358293.m3u8
 http://vavoo.net/live2/play3/349712854.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",ABU DHAHBI TV (1)
 http://vavoo.net/live2/play3/2798366712.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",ACCESS SACRAMENTO CHANNEL 18 (1)
-http://vavoo.net/live2/play3/976859220.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",AD SPORTS 1 (1)
 http://vavoo.net/live2/play3/2062676246.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",AD SPORTS 2 (1)
@@ -18213,8 +18445,6 @@ http://vavoo.net/live2/play3/1158172945.m3u8
 http://vavoo.net/live2/play3/3616888284.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",AL AOULA INTER (1)
 http://vavoo.net/live2/play3/656703943.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",AL AOULA LAYOUNE (1)
-http://vavoo.net/live2/play3/1149103615.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",AL AOULA TNT (1)
 http://vavoo.net/live2/play3/718684517.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",AL ARABIYA AL HADATH (1)
@@ -18267,8 +18497,6 @@ http://vavoo.net/live2/play3/2663630046.m3u8
 http://vavoo.net/live2/play3/797682225.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",AL KALEMA TV (6)
 http://vavoo.net/live2/play3/1009259775.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",AL KASS SPORTS 1 (1)
-http://vavoo.net/live2/play3/2153971898.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",AL KASS SPORTS 2 (1)
 http://vavoo.net/live2/play3/3351476842.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",AL KAWTHAR.PALESTINE (1)
@@ -18299,8 +18527,6 @@ http://vavoo.net/live2/play3/823393617.m3u8
 http://vavoo.net/live2/play3/972869906.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",AL NAHAR (1)
 http://vavoo.net/live2/play3/3523698763.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",AL NAHAR DRAMA (BACKUP) (1)
-http://vavoo.net/live2/play3/2607752088.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",AL NAS ISLAM (1)
 http://vavoo.net/live2/play3/3074956067.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",AL ONS TV MAROC (1)
@@ -18561,6 +18787,8 @@ http://vavoo.net/live2/play3/3734777916.m3u8
 http://vavoo.net/live2/play3/2283240111.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",ARGENTINÍSIMA SATELITAL (6)
 http://vavoo.net/live2/play3/2298741299.m3u8
+#EXTINF:-1 tvg-id="" group-title="Arabia",ARRABIAA (1)
+http://vavoo.net/live2/play3/205190391.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",ARRIADIA MOURITANIA (1)
 http://vavoo.net/live2/play3/3220546767.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",ARRYADIA LIVE (1)
@@ -18639,8 +18867,6 @@ http://vavoo.net/live2/play3/3159722484.m3u8
 http://vavoo.net/live2/play3/3966209327.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",B**N ANIMAL PLANET (1)
 http://vavoo.net/live2/play3/2280672972.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",B**N BABY (1)
-http://vavoo.net/live2/play3/2431792248.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",B**N BBC EARTH (1)
 http://vavoo.net/live2/play3/3080597452.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",B**N BOOBMRANG (1)
@@ -18766,11 +18992,13 @@ http://vavoo.net/live2/play3/992275182.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN AFC SOURCE FAMILY (1)
 http://vavoo.net/live2/play3/737390683.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN AFC1 (1)
+http://vavoo.net/live2/play3/839178749.m3u8
+#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN AFC1 (1)
 http://vavoo.net/live2/play3/1528114085.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN AFC2 (1)
 http://vavoo.net/live2/play3/3163282974.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN AFC3 (1)
-http://vavoo.net/live2/play3/1881267840.m3u8
+#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN AFC2 (1)
+http://vavoo.net/live2/play3/3583650886.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN AFC3 (1)
 http://vavoo.net/live2/play3/422587608.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN AMC (1)
@@ -18813,20 +19041,12 @@ http://vavoo.net/live2/play3/1765016759.m3u8
 http://vavoo.net/live2/play3/3003638303.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN MOVIES 1 (1)
 http://vavoo.net/live2/play3/3227129888.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN MOVIES 1 (1)
-http://vavoo.net/live2/play3/953555048.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN MOVIES 1 (PREMIERE) (1)
 http://vavoo.net/live2/play3/3908769843.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN MOVIES 2 (1)
-http://vavoo.net/live2/play3/2281333488.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN MOVIES 2 (1)
 http://vavoo.net/live2/play3/3059294091.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN MOVIES 2 (ACTION) (1)
 http://vavoo.net/live2/play3/2776956416.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN MOVIES 3 (1)
-http://vavoo.net/live2/play3/3130673984.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN MOVIES 3 (1)
-http://vavoo.net/live2/play3/2062753557.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN MOVIES 3 (DRAMA) (1)
 http://vavoo.net/live2/play3/1486940610.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN MOVIES 4 (1)
@@ -18837,6 +19057,10 @@ http://vavoo.net/live2/play3/1882592780.m3u8
 http://vavoo.net/live2/play3/2510882.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN OUTDOOR (1)
 http://vavoo.net/live2/play3/676285387.m3u8
+#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN PREMUIM1 (1)
+http://vavoo.net/live2/play3/633673383.m3u8
+#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN PREMUIM1 (1)
+http://vavoo.net/live2/play3/1752169326.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN PREMUIM1 (1)
 http://vavoo.net/live2/play3/25037110.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN PREMUIM2 (1)
@@ -18857,8 +19081,6 @@ http://vavoo.net/live2/play3/2202611551.m3u8
 http://vavoo.net/live2/play3/231090364.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS (1)
 http://vavoo.net/live2/play3/1056614008.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 1 (1)
-http://vavoo.net/live2/play3/1564627444.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 1 (1)
 http://vavoo.net/live2/play3/372172112.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 1 (1)
@@ -18889,14 +19111,14 @@ http://vavoo.net/live2/play3/849681587.m3u8
 http://vavoo.net/live2/play3/1697037782.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 1 PREMIUM (1)
 http://vavoo.net/live2/play3/1914867451.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 1 PREMIUM (BACKUP 2) (1)
-http://vavoo.net/live2/play3/3914011783.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 1 PREMIUM (BACKUP) (1)
 http://vavoo.net/live2/play3/83187634.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 1 PREMIUM 1080 LOCAL (1)
 http://vavoo.net/live2/play3/3487656179.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 1 PREMIUM 1MB (1)
 http://vavoo.net/live2/play3/908164763.m3u8
+#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 1 PREMIUM LOW (1)
+http://vavoo.net/live2/play3/1582724745.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 10 (1)
 http://vavoo.net/live2/play3/512081022.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 10 (1)
@@ -18919,8 +19141,6 @@ http://vavoo.net/live2/play3/235859680.m3u8
 http://vavoo.net/live2/play3/2691909189.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 2 (1)
 http://vavoo.net/live2/play3/1730092216.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 2 (1)
-http://vavoo.net/live2/play3/2219342131.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 2 (BACKUP 2) (1)
 http://vavoo.net/live2/play3/2382327076.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 2 (BACKUP 3) (1)
@@ -18943,12 +19163,6 @@ http://vavoo.net/live2/play3/1237032528.m3u8
 http://vavoo.net/live2/play3/2409652404.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 2 PREMIUM (1)
 http://vavoo.net/live2/play3/1542076937.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 2 PREMIUM (BACKUP) (1)
-http://vavoo.net/live2/play3/1032714994.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 2 PREMIUM 1080 LOCAL (1)
-http://vavoo.net/live2/play3/2550120923.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 2 PREMIUM 1MB (1)
-http://vavoo.net/live2/play3/1706763551.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 2 PREMIUM LOW (1)
 http://vavoo.net/live2/play3/231484685.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 3 (1)
@@ -18959,8 +19173,6 @@ http://vavoo.net/live2/play3/3265588862.m3u8
 http://vavoo.net/live2/play3/1337011579.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 3 (1)
 http://vavoo.net/live2/play3/2880773158.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 3 (1)
-http://vavoo.net/live2/play3/3106427011.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 3 (BACKUP 2) (1)
 http://vavoo.net/live2/play3/1511910780.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 3 (BACKUP 3) (1)
@@ -18971,6 +19183,8 @@ http://vavoo.net/live2/play3/2740779921.m3u8
 http://vavoo.net/live2/play3/853493341.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 3 HQ (1)
 http://vavoo.net/live2/play3/1789195916.m3u8
+#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 3 LOCAL (1)
+http://vavoo.net/live2/play3/2604364616.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 3 PREMIUM (1)
 http://vavoo.net/live2/play3/807438699.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 3 PREMIUM (1)
@@ -18988,8 +19202,6 @@ http://vavoo.net/live2/play3/3793612380.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 3 PREMIUM LOW (1)
 http://vavoo.net/live2/play3/2322261582.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 4 (1)
-http://vavoo.net/live2/play3/2510478980.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 4 (1)
 http://vavoo.net/live2/play3/1555669023.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 4 (1)
 http://vavoo.net/live2/play3/3361859431.m3u8
@@ -19005,10 +19217,6 @@ http://vavoo.net/live2/play3/3331412305.m3u8
 http://vavoo.net/live2/play3/307051030.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 4 HQ (1)
 http://vavoo.net/live2/play3/1617035157.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 4 LOCAL (1)
-http://vavoo.net/live2/play3/4277590408.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 5 (1)
-http://vavoo.net/live2/play3/2831349556.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 5 (1)
 http://vavoo.net/live2/play3/1271051356.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 5 (1)
@@ -19027,6 +19235,8 @@ http://vavoo.net/live2/play3/1537126439.m3u8
 http://vavoo.net/live2/play3/2515267925.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 5 HQ (1)
 http://vavoo.net/live2/play3/2899050251.m3u8
+#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 5 LOCAL (1)
+http://vavoo.net/live2/play3/1677277438.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 6 (1)
 http://vavoo.net/live2/play3/1917814937.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 6 (1)
@@ -19037,6 +19247,8 @@ http://vavoo.net/live2/play3/2845369919.m3u8
 http://vavoo.net/live2/play3/3814003266.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 6 (1)
 http://vavoo.net/live2/play3/1908989939.m3u8
+#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 6 (BACKUP 2) (1)
+http://vavoo.net/live2/play3/1687642310.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 6 (BACKUP) (1)
 http://vavoo.net/live2/play3/671061500.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS 6 (BACKUP) (1)
@@ -19090,13 +19302,7 @@ http://vavoo.net/live2/play3/4217694788.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS AFC (1)
 http://vavoo.net/live2/play3/2630530373.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS AFC (1)
-http://vavoo.net/live2/play3/36852918.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS AFC (1)
-http://vavoo.net/live2/play3/2641117215.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS AFC (1)
 http://vavoo.net/live2/play3/37332666.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS AFC (1)
-http://vavoo.net/live2/play3/4101878343.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS AFC 1 (1)
 http://vavoo.net/live2/play3/1258183245.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEIN SPORTS AFC 1 (1)
@@ -19193,8 +19399,6 @@ http://vavoo.net/live2/play3/1778116732.m3u8
 http://vavoo.net/live2/play3/1048399915.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEINSPORT AR 1 PREMIUM (1)
 http://vavoo.net/live2/play3/42527681.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",BEINSPORT AR 2 (1)
-http://vavoo.net/live2/play3/2044537595.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEINSPORT AR 2 PREMIUM (1)
 http://vavoo.net/live2/play3/3208808207.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",BEINSPORT AR 3 (1)
@@ -19837,8 +20041,6 @@ http://vavoo.net/live2/play3/276950299.m3u8
 http://vavoo.net/live2/play3/1461819339.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",KSA SSC 3 (1)
 http://vavoo.net/live2/play3/1782693499.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",KSA SSC 4 (1)
-http://vavoo.net/live2/play3/3630260843.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",KSA SSC 5 (1)
 http://vavoo.net/live2/play3/3842067419.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",KSA SSC 6 (1)
@@ -20015,6 +20217,8 @@ http://vavoo.net/live2/play3/1036470826.m3u8
 http://vavoo.net/live2/play3/2635333027.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",MBC 1 (FHD) (1)
 http://vavoo.net/live2/play3/3896932530.m3u8
+#EXTINF:-1 tvg-id="" group-title="Arabia",MBC 1 USA (FHD) (1)
+http://vavoo.net/live2/play3/3441997029.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",MBC 3 EUR (FHD) (1)
 http://vavoo.net/live2/play3/159425668.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",MBC ACTION (1)
@@ -20163,8 +20367,6 @@ http://vavoo.net/live2/play3/1935026666.m3u8
 http://vavoo.net/live2/play3/2738048740.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",NAT 2 TNT (1)
 http://vavoo.net/live2/play3/2596172321.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",NAT GEO (1)
-http://vavoo.net/live2/play3/1819374107.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",NAT GEO (6)
 http://vavoo.net/live2/play3/4188386299.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",NAT GEO ABU DHABI (1)
@@ -20259,8 +20461,6 @@ http://vavoo.net/live2/play3/4195206214.m3u8
 http://vavoo.net/live2/play3/4120529268.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",ON LIVE (1)
 http://vavoo.net/live2/play3/2849225154.m3u8
-#EXTINF:-1 tvg-id="" group-title="Arabia",ON SPORT (1)
-http://vavoo.net/live2/play3/1096885532.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",ON TIME SPORTS 3FHD (1)
 http://vavoo.net/live2/play3/1849627972.m3u8
 #EXTINF:-1 tvg-id="" group-title="Arabia",ON TIME SPORTS 3HD (1)
